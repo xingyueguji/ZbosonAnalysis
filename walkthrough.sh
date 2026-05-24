@@ -80,8 +80,11 @@ stage_01_pbpb_efficiency() {
 # OUTPUTS: $ZBOSON_18/rootfile/{mc_signal,mc_w,mc_tt}.root
 # =============================================================================
 stage_02_pbpb_backgrounds() {
-    banner "02 PbPb backgrounds  [OLD: ZBoson_18/get_all_bk_mc.C]"
-    run_root "$ZBOSON_18" "get_all_bk_mc.C"
+    banner "02 PbPb backgrounds  [NEW: pbpb/backgrounds.C]"
+    # Loop over signal (opt=1), W (opt=2), ttbar (opt=3)
+    run_root "$ZANALYSIS/pbpb" "backgrounds.C(1)"
+    run_root "$ZANALYSIS/pbpb" "backgrounds.C(2)"
+    run_root "$ZANALYSIS/pbpb" "backgrounds.C(3)"
 }
 
 # =============================================================================
@@ -98,10 +101,10 @@ stage_02_pbpb_backgrounds() {
 #          migrated)
 # =============================================================================
 stage_03_pbpb_normalize() {
-    banner "03 PbPb normalize  [OLD: ZBoson_18/plot_normalize.C (called 1..8)]"
+    banner "03 PbPb normalize  [NEW: pbpb/normalize.C (called 1..8)]"
     # Old run_all.C ran plot_normalize(1) ... plot_normalize(8) sequentially.
     for opt in 1 2 3 4 5 6 7 8; do
-        run_root "$ZBOSON_18" "plot_normalize.C($opt)"
+        run_root "$ZANALYSIS/pbpb" "normalize.C($opt)"
     done
 }
 
@@ -116,8 +119,8 @@ stage_03_pbpb_normalize() {
 # OUTPUTS: $ZBOSON_18/rootfile/data_file.root
 # =============================================================================
 stage_04_pbpb_data() {
-    banner "04 PbPb data skim + weights  [OLD: ZBoson_18/get_data.C]"
-    run_root "$ZBOSON_18" "get_data.C"
+    banner "04 PbPb data skim + weights  [NEW: pbpb/data_skim.C]"
+    run_root "$ZANALYSIS/pbpb" "data_skim.C"
 }
 
 # =============================================================================
@@ -130,8 +133,8 @@ stage_04_pbpb_data() {
 # OUTPUTS: $ZBOSON_18/rootfile/ss_bk.root (or equivalent)
 # =============================================================================
 stage_05_pbpb_ssbkg() {
-    banner "05 PbPb same-sign background  [OLD: ZBoson_18/get_ss_bk.C]"
-    run_root "$ZBOSON_18" "get_ss_bk.C"
+    banner "05 PbPb same-sign background  [NEW: pbpb/ss_background.C]"
+    run_root "$ZANALYSIS/pbpb" "ss_background.C"
 }
 
 # =============================================================================
