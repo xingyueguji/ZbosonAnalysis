@@ -138,28 +138,57 @@ stage_05_pbpb_ssbkg() {
 }
 
 # =============================================================================
-# STAGE 06 — PbPb templates with all systematic variants  [OLD]
+# STAGE 06 — PbPb templates with all systematic variants  [NEW]
 # -----------------------------------------------------------------------------
-# Master template factory: produces the per-systematic, per-centrality MC
-# templates that get fed to the final χ² scan.
+# Master template factory. For each variant in the canonical PbPb + pp set
+# (see config/pipeline.conf), produces one template_<variant>.root file
+# containing the 42 x 42 grid of per-centrality templates that the χ² scan
+# (stages 13+) reads.
 #
-# Active PbPb variants (see config/pipeline.conf):
-#   Nominal, nominal_nobk, Acoup, Acodown, HFup, HFdown, tnpU, tnpD, massrange
+# Was a 26-way `int type` switch + 3-way `int version` switch. Now table-
+# driven inside pbpb/templates.C (variant names match the output filenames).
+# Includes a presence-check on each input ratio file — if a ratio is missing,
+# the macro prints a clear error instead of crashing later in chisquaretest.h.
 #
-# NOTE — this is the macro that takes (type, version) parameters. The
-# "version" and large `type` switch is a major target for the refactor:
-# we want a single table-driven loop, not a 26-way switch.
-#
-# (The PbPb mass fits, formerly stages 05–06 (get_fit_mc.C / get_fit.C), are
-# dropped from the pipeline — their outputs were unused.)
-#
-# INPUTS:  PbPb MC after stage 02, normalized via stage 03
-# OUTPUTS: $ZBOSON_18/rootfile/mc_signal.root with keys
-#          template_FA_<variant>_<i_shift>_<i_smear>_<cent>
+# INPUTS:  ratio grids from stages 11–12 (per variant);
+#          PbPb MC + mc_eff.root (from stages 01, 02)
+# OUTPUTS: $ZANALYSIS/output/pbpb/rootfile/version_2/template_<variant>.root
+#          (one file per variant; 17 canonical variants below)
 # =============================================================================
 stage_06_pbpb_templates() {
-    banner "06 PbPb templates  [OLD: ZBoson_18/get_all_bk_mc_template.C]"
-    run_root "$ZBOSON_18" "get_all_bk_mc_template.C"
+    banner "06 PbPb templates  [NEW: pbpb/templates.C (loops over variants)]"
+    # Canonical PbPb variants (mapping to config/pipeline.conf SYSTEMATICS_PBPB):
+    #   Nominal -> PbPb_zoomin_nominal
+    #   nominal_nobk -> PbPb_zoomin_nominal_no_bksub
+    #   Acoup/Acodown -> PbPb_zoomin_acoup / _acodown
+    #   HFup/HFdown   -> PbPb_zoomin_HF_up / _HF_down
+    #   tnpU/tnpD     -> PbPb_zoomin_tnpU / _tnpD
+    #   massrange     -> PbPb_zoomin_nominal_range
+    local PBPB_VARIANTS=(
+        PbPb_zoomin_nominal
+        PbPb_zoomin_nominal_no_bksub
+        PbPb_zoomin_acoup
+        PbPb_zoomin_acodown
+        PbPb_zoomin_HF_up
+        PbPb_zoomin_HF_down
+        PbPb_zoomin_tnpU
+        PbPb_zoomin_tnpD
+        PbPb_zoomin_nominal_range
+    )
+    # Canonical pp variants (mapping to config/pipeline.conf SYSTEMATICS_PP):
+    local PP_VARIANTS=(
+        pp_zoomin_nominal
+        pp_zoomin_nominal_1D_pT
+        pp_zoomin_nominal_no_bksub
+        pp_zoomin_nominal_range
+        pp_zoomin_acoup
+        pp_zoomin_acodown
+        pp_zoomin_tnpU
+        pp_zoomin_tnpD
+    )
+    for v in "${PBPB_VARIANTS[@]}" "${PP_VARIANTS[@]}"; do
+        run_root "$ZANALYSIS/pbpb" "templates.C(\"$v\")"
+    done
 }
 
 # =============================================================================
