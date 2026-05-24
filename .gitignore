@@ -1,0 +1,15 @@
+output/*
+!output/.gitkeep
+
+# ROOT / ACLiC build artifacts
+*.so
+*.d
+*.pcm
+*_ACLiC_*
+*.rootmap
+AutoDict_*
+
+# OS / editor
+.DS_Store
+*.swp
+*~
