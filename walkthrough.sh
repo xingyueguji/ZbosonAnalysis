@@ -53,17 +53,21 @@ banner() {
 }
 
 # =============================================================================
-# STAGE 01 — PbPb MC efficiency  [OLD]
+# STAGE 01 — PbPb MC efficiency  [NEW]
 # -----------------------------------------------------------------------------
-# Computes the 2D (pT × |y|) reconstruction efficiency for Z→μμ in PbPb MC,
-# split into 11 centrality bins. Output is used to correct PbPb data later.
+# Computes the 2D (rapidity × pT) reconstruction efficiency for Z→μμ in PbPb
+# MC, split into 11 centrality bins. Also writes 6 systematic variants (TnP
+# up/down, acoupling up/down, no-SF nominal/up/down). Output is used to
+# correct PbPb data later.
 #
-# INPUTS:  PbPb MC ntuples (paths hardcoded inside the macro)
-# OUTPUTS: $ZBOSON_18/rootfile/mc_eff.root
+# INPUTS:  PbPb MC ntuples (paths inside pbpb/MC_18.h);
+#          pbpb/WeightsAndEfficiencies_Z2mummu/{vz,centralityFlattening,
+#          ptSpectrumReweighting}.root
+# OUTPUTS: $ZANALYSIS/output/pbpb/rootfile/mc_eff.root
 # =============================================================================
 stage_01_pbpb_efficiency() {
-    banner "01 PbPb MC efficiency  [OLD: ZBoson_18/get_mc_eff.C]"
-    run_root "$ZBOSON_18" "get_mc_eff.C"
+    banner "01 PbPb MC efficiency  [NEW: pbpb/efficiency.C]"
+    run_root "$ZANALYSIS/pbpb" "efficiency.C"
 }
 
 # =============================================================================

@@ -9,6 +9,12 @@ output/*
 *.rootmap
 AutoDict_*
 
+# Exception: the pbpb/ pipeline needs the precompiled UCharVecVec dictionary
+# for reading the VertexComposite ntuples. Source + rebuild instructions live
+# alongside it in pbpb/header/README.md.
+!pbpb/header/libDict.so
+!pbpb/header/*.pcm
+
 # OS / editor
 .DS_Store
 *.swp
