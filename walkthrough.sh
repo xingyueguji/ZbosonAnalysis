@@ -235,35 +235,35 @@ stage_11_pp_fit() {
 }
 
 # =============================================================================
-# STAGE 12 — PbPb ratio grid (zoom-in)  [OLD]
+# STAGE 12 — PbPb ratio grid (zoom-in)  [NEW]
 # -----------------------------------------------------------------------------
 # Generates the densely sampled grid of BW⊗Gauss deformation ratios per
-# PbPb centrality bin. Each ratio is a TF1 stored as
+# PbPb centrality / pT bin. Each ratio is a TF1 stored as
 # Compare_shift_{i}_smear_{j} inside a per-bin ROOT file.
 #
-# Reads (Δm, Δσ) search bounds from text files in $PP_18/zoomin/version_X/
-# (the canonical source of those bounds in the current workflow is TBD —
-#  the previously-listed get_scan_*.C macros are a sanity-check study, not
-#  the production pipeline; clarify with user when migrating this stage).
+# Reads (Δm, Δσ) search bounds from text files in
+# /Users/zhenghuang/pp_18/zoomin/version_X/ (still served from the old folder
+# until pp/ is migrated).
 #
-# OUTPUTS: $BWGAUS/zoomin/version_X/*.root (TF1 grids)
+# INPUTS:  /Users/zhenghuang/pp_18/zoomin/version_X/PbPb_FA_*.txt
+# OUTPUTS: $ZANALYSIS/output/ratios/zoomin/version_X/*.root
 # =============================================================================
 stage_12_ratios_pbpb() {
-    banner "12 PbPb ratio grid  [OLD: bwgaus/run_ratio_zoomed_in.C]"
-    run_root "$BWGAUS" "run_ratio_zoomed_in.C"
+    banner "12 PbPb ratio grid  [NEW: ratios/run_pbpb.C]"
+    run_root "$ZANALYSIS/ratios" "run_pbpb.C"
 }
 
 # =============================================================================
-# STAGE 13 — pp ratio grid (zoom-in)  [OLD]
+# STAGE 13 — pp ratio grid (zoom-in)  [NEW]
 # -----------------------------------------------------------------------------
 # Same as stage 12 but for the pp inclusive sample.
 #
-# INPUTS:  $PP_18/zoomin/version_X/pp_FA_*.txt
-# OUTPUTS: $BWGAUS/zoomin_pp/version_X/*.root
+# INPUTS:  /Users/zhenghuang/pp_18/zoomin/version_X/pp_FA_*.txt
+# OUTPUTS: $ZANALYSIS/output/ratios/zoomin_pp/version_X/*.root
 # =============================================================================
 stage_13_ratios_pp() {
-    banner "13 pp ratio grid  [OLD: bwgaus/run_ratio_zoomed_in_pp.C]"
-    run_root "$BWGAUS" "run_ratio_zoomed_in_pp.C"
+    banner "13 pp ratio grid  [NEW: ratios/run_pp.C]"
+    run_root "$ZANALYSIS/ratios" "run_pp.C"
 }
 
 # =============================================================================
