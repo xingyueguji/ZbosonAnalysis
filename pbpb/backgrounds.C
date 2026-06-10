@@ -97,6 +97,12 @@ void backgrounds(int opt = 1)
 	for (int i = 0; i < number_phi_bins; i++) {
 		FA_nominal_phi_plus[i] = new TH1D(Form("PbPb_mc_FA_nominal_phi_plus_%i", i), "", 120, 60, 120);
 	}
+
+	// m_gen − m_reco for gen-matched Z candidates, centrality-inclusive
+	// (cent slot 4 = 0-100%, the bin the analysis fits), weighted exactly
+	// like the FA_nominal_4 fill. Signal MC only (opt==1); plotted by the
+	// standalone pp/plot_gen_minus_reco.C alongside the pp companion.
+	TH1D *FA_gen_minus_reco = new TH1D("PbPb_mc_FA_gen_minus_reco", "", 400, -10, 10);
 	for (int i = 0; i < s->centarraysize; i++) {
 		FA_nominal[i]        = new TH1D(Form("FA_nominal_%i", i),        "", 120, 60, 120);
 		FA_AcoUp[i]          = new TH1D(Form("FA_AcoUp_%i", i),          "", 120, 60, 120);
@@ -193,6 +199,15 @@ void backgrounds(int opt = 1)
 				FA_nominal_phi_plus[phibin]->Fill(s->mass[j], 1.0 / efficiency * eventweight);
 			}
 
+			if (opt == 1 && !isTau && passesAco[0] && centbinpositioncounter[4] != 0) {
+				for (unsigned int g = 0; g < s->candSize_gen; g++) {
+					if (s->RecIdx_gen[g] != (int)j) continue;
+					double efficiency = s->getEfficiency(e[4], s->y[j], s->pT[j]);
+					FA_gen_minus_reco->Fill(s->Calc_Z_gen(g) - s->mass[j], 1.0 / efficiency * eventweight);
+					break;
+				}
+			}
+
 			for (int k = 0; k < s->centarraysize; k++) {
 				if (centbinpositioncounter[k] == 0) continue;
 
@@ -253,6 +268,7 @@ void backgrounds(int opt = 1)
 	for (int i = 0; i < number_phi_bins; i++) {
 		FA_nominal_phi_plus[i]->Write("", 2);
 	}
+	if (opt == 1) FA_gen_minus_reco->Write("", 2);
 	histogram_file->Close();
 
 	TFile *ratio = new TFile(PBPB_OUTPUT_DIR + "mc_pTratio.root", "UPDATE");

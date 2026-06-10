@@ -219,9 +219,24 @@ void normalize(int opt = 1)
 
 		ovo->areanormalize(h_FA_data[i]);
 
-		// compositeplot signature changed (dropped isEta param — FA only)
+		// compositeplot signature changed (dropped isEta param — FA only;
+		// dropped `opt` switch — now takes the output dir, mkdirs it, and
+		// writes composite_<i>.pdf into it). Variant name comes from the
+		// canonical pipeline.conf set; output goes to PBPB_PLOTS_DIR.
+		TString variant_name;
+		switch (opt) {
+			case 1: variant_name = "nominal";   break;
+			case 2: variant_name = "tnpU";      break;
+			case 3: variant_name = "tnpD";      break;
+			case 4: variant_name = "acoup";     break;
+			case 5: variant_name = "acodown";   break;
+			case 6: variant_name = "massrange"; break;
+			case 7: variant_name = "HFup";      break;
+			case 8: variant_name = "HFdown";    break;
+		}
+		const TString out_dir = PBPB_PLOTS_DIR + "composite/" + variant_name + "/";
 		ovo->compositeplot(h_FA_data[i], h_FA_mcsignal[i], h_FA_samesign[i],
-		                   h_FA_mctau[i], h_FA_mcW[i], h_FA_mctt[i], i, opt);
+		                   h_FA_mctau[i], h_FA_mcW[i], h_FA_mctt[i], i, out_dir);
 
 		if (opt == 1) ovo->savehistogram(h_normalized_mc_FA[i], h_normalized_data_FA[i], h_normalized_mc_bk_FA[i], i, f_FA_nominal);
 		if (opt == 2) ovo->savehistogram(h_normalized_mc_FA[i], h_normalized_data_FA[i], h_normalized_mc_bk_FA[i], i, f_FA_tnpU);

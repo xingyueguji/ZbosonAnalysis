@@ -23,3 +23,9 @@ const TString PBPB_HEADER_DIR =
 // use by whichever stage runs first.
 const TString PBPB_OUTPUT_DIR =
     "/Users/zhenghuang/Zanalysis/output/pbpb/rootfile/";
+
+// Where pbpb stages write their diagnostic plots (PDF / PNG). Each stage
+// builds its own sub-tree underneath (e.g. composite/<variant>/composite_<i>.pdf
+// for normalize.C). The directory is auto-created on first SaveAs.
+const TString PBPB_PLOTS_DIR =
+    "/Users/zhenghuang/Zanalysis/output/pbpb/plots/";

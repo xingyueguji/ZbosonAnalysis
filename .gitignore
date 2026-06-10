@@ -1,5 +1,6 @@
 output/*
 !output/.gitkeep
+.claude/
 
 # ROOT / ACLiC build artifacts
 *.so

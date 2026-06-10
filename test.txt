@@ -1,0 +1,1857 @@
+
+============================================================
+  15 combine contours  [NEW: pp/combine_contours.C]
+============================================================
+>> cd /Users/zhenghuang/Zanalysis/pp && root -b -q -l "combine_contours.C" 
+
+Processing combine_contours.C...
+
+=================================================
+centrality bins: 0 - 10   [sig_1_0_10]
+-------------------------------------------------
+  stat (PbPb):  dM = 36.4541 MeV,  dGamma = 62.0275 MeV
+  stat (pp):  dM = 5.6513 MeV,  dGamma = 9.4782 MeV
+  stat (PbPb - pp):  dM = 36.8895 MeV,  dGamma = 62.7475 MeV
+--- systematic sources ---
+  PbPb TnP U:  dM = 0.668265 MeV,  dGamma = 1.71396 MeV
+  PbPb TnP D:  dM = 0.659187 MeV,  dGamma = 0.653582 MeV
+  PbPb Aco Up:  dM = 0.733194 MeV,  dGamma = 2.18688 MeV
+  PbPb Aco Down:  dM = 1.26205 MeV,  dGamma = 1.48353 MeV
+  PbPb nobk:  dM = 1.52131 MeV,  dGamma = 21.6464 MeV
+  PbPb mass range:  dM = 0.66969 MeV,  dGamma = 6.73753 MeV
+  PbPb HF up:  dM = 3.22475 MeV,  dGamma = 0.659555 MeV
+  PbPb HF down:  dM = 0.637738 MeV,  dGamma = 0.613378 MeV
+  pp TnP U:  dM = 0.660681 MeV,  dGamma = 0.872326 MeV
+  pp TnP D:  dM = 0.661522 MeV,  dGamma = 1.22018 MeV
+  pp Aco Up:  dM = 0.590969 MeV,  dGamma = 0.295522 MeV
+  pp Aco Down:  dM = 0.523862 MeV,  dGamma = 0.413419 MeV
+  pp nobk:  dM = 1.2543 MeV,  dGamma = 24.0343 MeV
+  pp mass range:  dM = 0.639714 MeV,  dGamma = 0.658083 MeV
+  pp 1D pT:  dM = 0.804771 MeV,  dGamma = 2.92152 MeV
+  PbPb total syst:  dM = 3.8148 MeV,  dGamma = 22.8581 MeV
+  pp total syst:  dM = 1.84972 MeV,  dGamma = 24.2527 MeV
+  PbPb - pp TnP U:  dM = 0.660255 MeV,  dGamma = 0.843418 MeV
+  PbPb - pp TnP D:  dM = 0.658719 MeV,  dGamma = 0.580299 MeV
+  PbPb - pp Aco Up:  dM = 0.725284 MeV,  dGamma = 2.14879 MeV
+  PbPb - pp Aco Down:  dM = 1.20438 MeV,  dGamma = 1.40606 MeV
+  PbPb - pp no bk:  dM = 0.721376 MeV,  dGamma = 2.38932 MeV
+  PbPb - pp mass range:  dM = 0.826391 MeV,  dGamma = 6.89755 MeV
+  PbPb - pp HFup:  dM = 3.22475 MeV,  dGamma = 0.659555 MeV
+  PbPb - pp HFdown:  dM = 0.637738 MeV,  dGamma = 0.613378 MeV
+  PbPb - pp 1D_pT:  dM = 0.804771 MeV,  dGamma = 2.92152 MeV
+  PbPb - pp total syst:  dM = 3.69035 MeV,  dGamma = 8.2438 MeV
+
+=================================================
+centrality bins: 0 - 10   [sig_2_0_10]
+-------------------------------------------------
+  stat (PbPb):  dM = 59.2126 MeV,  dGamma = 99.2236 MeV
+  stat (pp):  dM = 8.92816 MeV,  dGamma = 15.3006 MeV
+  stat (PbPb - pp):  dM = 59.8819 MeV,  dGamma = 100.396 MeV
+--- systematic sources ---
+  PbPb TnP U:  dM = 0.662289 MeV,  dGamma = 2.79194 MeV
+  PbPb TnP D:  dM = 0.655538 MeV,  dGamma = 0.44616 MeV
+  PbPb Aco Up:  dM = 0.761939 MeV,  dGamma = 3.26405 MeV
+  PbPb Aco Down:  dM = 1.11717 MeV,  dGamma = 0.717789 MeV
+  PbPb nobk:  dM = 1.56989 MeV,  dGamma = 20.5679 MeV
+  PbPb mass range:  dM = 0.662438 MeV,  dGamma = 7.81605 MeV
+  PbPb HF up:  dM = 3.17785 MeV,  dGamma = 1.23324 MeV
+  PbPb HF down:  dM = 0.675019 MeV,  dGamma = 0.695102 MeV
+  pp TnP U:  dM = 0.660418 MeV,  dGamma = 0.950094 MeV
+  pp TnP D:  dM = 0.660713 MeV,  dGamma = 1.14168 MeV
+  pp Aco Up:  dM = 0.453519 MeV,  dGamma = 0.510325 MeV
+  pp Aco Down:  dM = 0.0616161 MeV,  dGamma = 0.658507 MeV
+  pp nobk:  dM = 1.35305 MeV,  dGamma = 23.9559 MeV
+  pp mass range:  dM = 0.514382 MeV,  dGamma = 0.655994 MeV
+  pp 1D pT:  dM = 0.746094 MeV,  dGamma = 2.84241 MeV
+  PbPb total syst:  dM = 3.80486 MeV,  dGamma = 22.4629 MeV
+  pp total syst:  dM = 1.81521 MeV,  dGamma = 24.1652 MeV
+  PbPb - pp TnP U:  dM = 0.668096 MeV,  dGamma = 1.84293 MeV
+  PbPb - pp TnP D:  dM = 0.667637 MeV,  dGamma = 1.57784 MeV
+  PbPb - pp Aco Up:  dM = 0.705427 MeV,  dGamma = 3.14721 MeV
+  PbPb - pp Aco Down:  dM = 1.16619 MeV,  dGamma = 0.719048 MeV
+  PbPb - pp no bk:  dM = 0.701306 MeV,  dGamma = 3.38832 MeV
+  PbPb - pp mass range:  dM = 0.791682 MeV,  dGamma = 7.8976 MeV
+  PbPb - pp HFup:  dM = 3.17785 MeV,  dGamma = 1.23324 MeV
+  PbPb - pp HFdown:  dM = 0.675019 MeV,  dGamma = 0.695102 MeV
+  PbPb - pp 1D_pT:  dM = 0.746094 MeV,  dGamma = 2.84241 MeV
+  PbPb - pp total syst:  dM = 3.62955 MeV,  dGamma = 9.8609 MeV
+
+=================================================
+centrality bins: 10 - 20   [sig_1_10_20]
+-------------------------------------------------
+  stat (PbPb):  dM = 44.5291 MeV,  dGamma = 74.312 MeV
+  stat (pp):  dM = 5.6513 MeV,  dGamma = 9.4782 MeV
+  stat (PbPb - pp):  dM = 44.8863 MeV,  dGamma = 74.914 MeV
+--- systematic sources ---
+  PbPb TnP U:  dM = 0.734469 MeV,  dGamma = 3.06781 MeV
+  PbPb TnP D:  dM = 0.357498 MeV,  dGamma = 0.649172 MeV
+  PbPb Aco Up:  dM = 1.32291 MeV,  dGamma = 1.21814 MeV
+  PbPb Aco Down:  dM = 0.711321 MeV,  dGamma = 2.16147 MeV
+  PbPb nobk:  dM = 0.659877 MeV,  dGamma = 22.5813 MeV
+  PbPb mass range:  dM = 1.36138 MeV,  dGamma = 6.70088 MeV
+  PbPb HF up:  dM = 6.84339 MeV,  dGamma = 10.7602 MeV
+  PbPb HF down:  dM = 0.842889 MeV,  dGamma = 1.04061 MeV
+  pp TnP U:  dM = 0.660681 MeV,  dGamma = 0.872326 MeV
+  pp TnP D:  dM = 0.661522 MeV,  dGamma = 1.22018 MeV
+  pp Aco Up:  dM = 0.590969 MeV,  dGamma = 0.295522 MeV
+  pp Aco Down:  dM = 0.523862 MeV,  dGamma = 0.413419 MeV
+  pp nobk:  dM = 1.2543 MeV,  dGamma = 24.0343 MeV
+  pp mass range:  dM = 0.639714 MeV,  dGamma = 0.658083 MeV
+  pp 1D pT:  dM = 0.804771 MeV,  dGamma = 2.92152 MeV
+  PbPb total syst:  dM = 7.29398 MeV,  dGamma = 26.1427 MeV
+  pp total syst:  dM = 1.84972 MeV,  dGamma = 24.2527 MeV
+  PbPb - pp TnP U:  dM = 0.707259 MeV,  dGamma = 2.19743 MeV
+  PbPb - pp TnP D:  dM = 0.695863 MeV,  dGamma = 1.16029 MeV
+  PbPb - pp Aco Up:  dM = 1.34217 MeV,  dGamma = 1.25136 MeV
+  PbPb - pp Aco Down:  dM = 0.73553 MeV,  dGamma = 2.08151 MeV
+  PbPb - pp no bk:  dM = 1.21339 MeV,  dGamma = 1.50606 MeV
+  PbPb - pp mass range:  dM = 1.92271 MeV,  dGamma = 6.54239 MeV
+  PbPb - pp HFup:  dM = 6.84339 MeV,  dGamma = 10.7602 MeV
+  PbPb - pp HFdown:  dM = 0.842889 MeV,  dGamma = 1.04061 MeV
+  PbPb - pp 1D_pT:  dM = 0.804771 MeV,  dGamma = 2.92152 MeV
+  PbPb - pp total syst:  dM = 7.51566 MeV,  dGamma = 13.3247 MeV
+
+=================================================
+centrality bins: 10 - 20   [sig_2_10_20]
+-------------------------------------------------
+  stat (PbPb):  dM = 71.5054 MeV,  dGamma = 120.579 MeV
+  stat (pp):  dM = 8.92816 MeV,  dGamma = 15.3006 MeV
+  stat (PbPb - pp):  dM = 72.0606 MeV,  dGamma = 121.546 MeV
+--- systematic sources ---
+  PbPb TnP U:  dM = 0.663514 MeV,  dGamma = 3.86308 MeV
+  PbPb TnP D:  dM = 0.660174 MeV,  dGamma = 0.730128 MeV
+  PbPb Aco Up:  dM = 0.873387 MeV,  dGamma = 0.694061 MeV
+  PbPb Aco Down:  dM = 0.904317 MeV,  dGamma = 1.39557 MeV
+  PbPb nobk:  dM = 0.76126 MeV,  dGamma = 21.7852 MeV
+  PbPb mass range:  dM = 1.72458 MeV,  dGamma = 5.90634 MeV
+  PbPb HF up:  dM = 7.2485 MeV,  dGamma = 11.5558 MeV
+  PbPb HF down:  dM = 0.693317 MeV,  dGamma = 1.77438 MeV
+  pp TnP U:  dM = 0.660418 MeV,  dGamma = 0.950094 MeV
+  pp TnP D:  dM = 0.660713 MeV,  dGamma = 1.14168 MeV
+  pp Aco Up:  dM = 0.453519 MeV,  dGamma = 0.510325 MeV
+  pp Aco Down:  dM = 0.0616161 MeV,  dGamma = 0.658507 MeV
+  pp nobk:  dM = 1.35305 MeV,  dGamma = 23.9559 MeV
+  pp mass range:  dM = 0.514382 MeV,  dGamma = 0.655994 MeV
+  pp 1D pT:  dM = 0.746094 MeV,  dGamma = 2.84241 MeV
+  PbPb total syst:  dM = 7.68822 MeV,  dGamma = 25.7247 MeV
+  pp total syst:  dM = 1.81521 MeV,  dGamma = 24.1652 MeV
+  PbPb - pp TnP U:  dM = 0.659784 MeV,  dGamma = 2.91364 MeV
+  PbPb - pp TnP D:  dM = 0.659753 MeV,  dGamma = 1.86829 MeV
+  PbPb - pp Aco Up:  dM = 1.01133 MeV,  dGamma = 0.742748 MeV
+  PbPb - pp Aco Down:  dM = 0.871836 MeV,  dGamma = 1.38933 MeV
+  PbPb - pp no bk:  dM = 1.01231 MeV,  dGamma = 2.1826 MeV
+  PbPb - pp mass range:  dM = 2.19573 MeV,  dGamma = 5.82667 MeV
+  PbPb - pp HFup:  dM = 7.2485 MeV,  dGamma = 11.5558 MeV
+  PbPb - pp HFdown:  dM = 0.693317 MeV,  dGamma = 1.77438 MeV
+  PbPb - pp 1D_pT:  dM = 0.746094 MeV,  dGamma = 2.84241 MeV
+  PbPb - pp total syst:  dM = 7.86213 MeV,  dGamma = 13.8818 MeV
+
+=================================================
+centrality bins: 20 - 30   [sig_1_20_30]
+-------------------------------------------------
+  stat (PbPb):  dM = 50.269 MeV,  dGamma = 88.1375 MeV
+  stat (pp):  dM = 5.6513 MeV,  dGamma = 9.4782 MeV
+  stat (PbPb - pp):  dM = 50.5857 MeV,  dGamma = 88.6456 MeV
+--- systematic sources ---
+  PbPb TnP U:  dM = 0.666953 MeV,  dGamma = 2.27489 MeV
+  PbPb TnP D:  dM = 0.319665 MeV,  dGamma = 0.632628 MeV
+  PbPb Aco Up:  dM = 1.15192 MeV,  dGamma = 5.21911 MeV
+  PbPb Aco Down:  dM = 0.704216 MeV,  dGamma = 14.9914 MeV
+  PbPb nobk:  dM = 1.33503 MeV,  dGamma = 22.4473 MeV
+  PbPb mass range:  dM = 2.45032 MeV,  dGamma = 25.2308 MeV
+  PbPb HF up:  dM = 9.56356 MeV,  dGamma = 12.0553 MeV
+  PbPb HF down:  dM = 3.11406 MeV,  dGamma = 4.64345 MeV
+  pp TnP U:  dM = 0.660681 MeV,  dGamma = 0.872326 MeV
+  pp TnP D:  dM = 0.661522 MeV,  dGamma = 1.22018 MeV
+  pp Aco Up:  dM = 0.590969 MeV,  dGamma = 0.295522 MeV
+  pp Aco Down:  dM = 0.523862 MeV,  dGamma = 0.413419 MeV
+  pp nobk:  dM = 1.2543 MeV,  dGamma = 24.0343 MeV
+  pp mass range:  dM = 0.639714 MeV,  dGamma = 0.658083 MeV
+  pp 1D pT:  dM = 0.804771 MeV,  dGamma = 2.92152 MeV
+  PbPb total syst:  dM = 10.8191 MeV,  dGamma = 39.1168 MeV
+  pp total syst:  dM = 1.84972 MeV,  dGamma = 24.2527 MeV
+  PbPb - pp TnP U:  dM = 0.675899 MeV,  dGamma = 1.40585 MeV
+  PbPb - pp TnP D:  dM = 0.676517 MeV,  dGamma = 1.14476 MeV
+  PbPb - pp Aco Up:  dM = 1.1672 MeV,  dGamma = 5.18125 MeV
+  PbPb - pp Aco Down:  dM = 0.684606 MeV,  dGamma = 14.9104 MeV
+  PbPb - pp no bk:  dM = 0.664895 MeV,  dGamma = 1.58748 MeV
+  PbPb - pp mass range:  dM = 1.86272 MeV,  dGamma = 25.3907 MeV
+  PbPb - pp HFup:  dM = 9.56356 MeV,  dGamma = 12.0553 MeV
+  PbPb - pp HFdown:  dM = 3.11406 MeV,  dGamma = 4.64345 MeV
+  PbPb - pp 1D_pT:  dM = 0.804771 MeV,  dGamma = 2.92152 MeV
+  PbPb - pp total syst:  dM = 10.6836 MeV,  dGamma = 32.2403 MeV
+
+=================================================
+centrality bins: 20 - 30   [sig_2_20_30]
+-------------------------------------------------
+  stat (PbPb):  dM = 80.6668 MeV,  dGamma = 142.177 MeV
+  stat (pp):  dM = 8.92816 MeV,  dGamma = 15.3006 MeV
+  stat (PbPb - pp):  dM = 81.1594 MeV,  dGamma = 142.998 MeV
+--- systematic sources ---
+  PbPb TnP U:  dM = 0.754733 MeV,  dGamma = 4.59343 MeV
+  PbPb TnP D:  dM = 0.659626 MeV,  dGamma = 2.23866 MeV
+  PbPb Aco Up:  dM = 0.949343 MeV,  dGamma = 7.53645 MeV
+  PbPb Aco Down:  dM = 0.659648 MeV,  dGamma = 12.673 MeV
+  PbPb nobk:  dM = 1.57187 MeV,  dGamma = 20.1289 MeV
+  PbPb mass range:  dM = 2.19519 MeV,  dGamma = 27.5493 MeV
+  PbPb HF up:  dM = 9.29552 MeV,  dGamma = 9.74055 MeV
+  PbPb HF down:  dM = 2.86488 MeV,  dGamma = 6.95196 MeV
+  pp TnP U:  dM = 0.660418 MeV,  dGamma = 0.950094 MeV
+  pp TnP D:  dM = 0.660713 MeV,  dGamma = 1.14168 MeV
+  pp Aco Up:  dM = 0.453519 MeV,  dGamma = 0.510325 MeV
+  pp Aco Down:  dM = 0.0616161 MeV,  dGamma = 0.658507 MeV
+  pp nobk:  dM = 1.35305 MeV,  dGamma = 23.9559 MeV
+  pp mass range:  dM = 0.514382 MeV,  dGamma = 0.655994 MeV
+  pp 1D pT:  dM = 0.746094 MeV,  dGamma = 2.84241 MeV
+  PbPb total syst:  dM = 10.209 MeV,  dGamma = 38.5711 MeV
+  pp total syst:  dM = 1.81521 MeV,  dGamma = 24.1652 MeV
+  PbPb - pp TnP U:  dM = 0.730511 MeV,  dGamma = 3.64416 MeV
+  PbPb - pp TnP D:  dM = 0.660152 MeV,  dGamma = 3.37995 MeV
+  PbPb - pp Aco Up:  dM = 1.04894 MeV,  dGamma = 7.42021 MeV
+  PbPb - pp Aco Down:  dM = 0.660181 MeV,  dGamma = 12.6703 MeV
+  PbPb - pp no bk:  dM = 0.702395 MeV,  dGamma = 3.82727 MeV
+  PbPb - pp mass range:  dM = 1.72175 MeV,  dGamma = 27.6307 MeV
+  PbPb - pp HFup:  dM = 9.29552 MeV,  dGamma = 9.74055 MeV
+  PbPb - pp HFdown:  dM = 2.86488 MeV,  dGamma = 6.95196 MeV
+  PbPb - pp 1D_pT:  dM = 0.746094 MeV,  dGamma = 2.84241 MeV
+  PbPb - pp total syst:  dM = 10.0759 MeV,  dGamma = 33.1856 MeV
+
+=================================================
+centrality bins: 30 - 100   [sig_1_30_100]
+-------------------------------------------------
+  stat (PbPb):  dM = 48.8275 MeV,  dGamma = 84.2957 MeV
+  stat (pp):  dM = 5.6513 MeV,  dGamma = 9.4782 MeV
+  stat (PbPb - pp):  dM = 49.1535 MeV,  dGamma = 84.8268 MeV
+--- systematic sources ---
+  PbPb TnP U:  dM = 0.664694 MeV,  dGamma = 2.23341 MeV
+  PbPb TnP D:  dM = 0.660985 MeV,  dGamma = 0.772958 MeV
+  PbPb Aco Up:  dM = 0.383784 MeV,  dGamma = 0.596139 MeV
+  PbPb Aco Down:  dM = 0.79332 MeV,  dGamma = 7.25067 MeV
+  PbPb nobk:  dM = 2.40796 MeV,  dGamma = 23.6547 MeV
+  PbPb mass range:  dM = 1.5453 MeV,  dGamma = 21.2363 MeV
+  PbPb HF up:  dM = 3.61249 MeV,  dGamma = 2.76422 MeV
+  PbPb HF down:  dM = 2.96743 MeV,  dGamma = 1.53707 MeV
+  pp TnP U:  dM = 0.660681 MeV,  dGamma = 0.872326 MeV
+  pp TnP D:  dM = 0.661522 MeV,  dGamma = 1.22018 MeV
+  pp Aco Up:  dM = 0.590969 MeV,  dGamma = 0.295522 MeV
+  pp Aco Down:  dM = 0.523862 MeV,  dGamma = 0.413419 MeV
+  pp nobk:  dM = 1.2543 MeV,  dGamma = 24.0343 MeV
+  pp mass range:  dM = 0.639714 MeV,  dGamma = 0.658083 MeV
+  pp 1D pT:  dM = 0.804771 MeV,  dGamma = 2.92152 MeV
+  PbPb total syst:  dM = 8.48087 MeV,  dGamma = 32.2068 MeV
+  pp total syst:  dM = 1.84972 MeV,  dGamma = 24.2527 MeV
+  PbPb - pp TnP U:  dM = 0.672533 MeV,  dGamma = 1.36417 MeV
+  PbPb - pp TnP D:  dM = 0.643157 MeV,  dGamma = 0.496743 MeV
+  PbPb - pp Aco Up:  dM = 0.433603 MeV,  dGamma = 0.578222 MeV
+  PbPb - pp Aco Down:  dM = 0.760112 MeV,  dGamma = 7.16959 MeV
+  PbPb - pp no bk:  dM = 1.26403 MeV,  dGamma = 0.7363 MeV
+  PbPb - pp mass range:  dM = 1.02123 MeV,  dGamma = 21.3962 MeV
+  PbPb - pp HFup:  dM = 3.61249 MeV,  dGamma = 2.76422 MeV
+  PbPb - pp HFdown:  dM = 2.96743 MeV,  dGamma = 1.53707 MeV
+  PbPb - pp 1D_pT:  dM = 0.804771 MeV,  dGamma = 2.92152 MeV
+  PbPb - pp total syst:  dM = 7.89664 MeV,  dGamma = 22.2252 MeV
+
+=================================================
+centrality bins: 30 - 100   [sig_2_30_100]
+-------------------------------------------------
+  stat (PbPb):  dM = 78.9865 MeV,  dGamma = 136.126 MeV
+  stat (pp):  dM = 8.92816 MeV,  dGamma = 15.3006 MeV
+  stat (PbPb - pp):  dM = 79.4895 MeV,  dGamma = 136.983 MeV
+--- systematic sources ---
+  PbPb TnP U:  dM = 0.74686 MeV,  dGamma = 4.24573 MeV
+  PbPb TnP D:  dM = 0.726648 MeV,  dGamma = 1.25591 MeV
+  PbPb Aco Up:  dM = 0.916174 MeV,  dGamma = 1.9038 MeV
+  PbPb Aco Down:  dM = 1.09874 MeV,  dGamma = 5.2396 MeV
+  PbPb nobk:  dM = 1.98582 MeV,  dGamma = 21.6426 MeV
+  PbPb mass range:  dM = 1.95486 MeV,  dGamma = 23.2485 MeV
+  PbPb HF up:  dM = 3.15101 MeV,  dGamma = 0.952065 MeV
+  PbPb HF down:  dM = 2.51547 MeV,  dGamma = 0.874821 MeV
+  pp TnP U:  dM = 0.660418 MeV,  dGamma = 0.950094 MeV
+  pp TnP D:  dM = 0.660713 MeV,  dGamma = 1.14168 MeV
+  pp Aco Up:  dM = 0.453519 MeV,  dGamma = 0.510325 MeV
+  pp Aco Down:  dM = 0.0616161 MeV,  dGamma = 0.658507 MeV
+  pp nobk:  dM = 1.35305 MeV,  dGamma = 23.9559 MeV
+  pp mass range:  dM = 0.514382 MeV,  dGamma = 0.655994 MeV
+  pp 1D pT:  dM = 0.746094 MeV,  dGamma = 2.84241 MeV
+  PbPb total syst:  dM = 5.30493 MeV,  dGamma = 32.4606 MeV
+  pp total syst:  dM = 1.81521 MeV,  dGamma = 24.1652 MeV
+  PbPb - pp TnP U:  dM = 0.770333 MeV,  dGamma = 3.29694 MeV
+  PbPb - pp TnP D:  dM = 0.766582 MeV,  dGamma = 2.38665 MeV
+  PbPb - pp Aco Up:  dM = 1.00562 MeV,  dGamma = 1.79541 MeV
+  PbPb - pp Aco Down:  dM = 1.13993 MeV,  dGamma = 5.23708 MeV
+  PbPb - pp no bk:  dM = 0.937021 MeV,  dGamma = 2.32102 MeV
+  PbPb - pp mass range:  dM = 1.49077 MeV,  dGamma = 23.3299 MeV
+  PbPb - pp HFup:  dM = 3.15101 MeV,  dGamma = 0.952065 MeV
+  PbPb - pp HFdown:  dM = 2.51547 MeV,  dGamma = 0.874821 MeV
+  PbPb - pp 1D_pT:  dM = 0.746094 MeV,  dGamma = 2.84241 MeV
+  PbPb - pp total syst:  dM = 5.07088 MeV,  dGamma = 24.3682 MeV
+
+=================================================
+centrality bins: 0 - 100   [sig_1_0_100]
+-------------------------------------------------
+  stat (PbPb):  dM = 21.8766 MeV,  dGamma = 38.2142 MeV
+  stat (pp):  dM = 5.6513 MeV,  dGamma = 9.4782 MeV
+  stat (PbPb - pp):  dM = 22.5947 MeV,  dGamma = 39.3721 MeV
+--- systematic sources ---
+  PbPb TnP U:  dM = 0.688914 MeV,  dGamma = 1.24899 MeV
+  PbPb TnP D:  dM = 0.688755 MeV,  dGamma = 1.23976 MeV
+  PbPb Aco Up:  dM = 0.482969 MeV,  dGamma = 0.626743 MeV
+  PbPb Aco Down:  dM = 0.699093 MeV,  dGamma = 5.69339 MeV
+  PbPb nobk:  dM = 1.50364 MeV,  dGamma = 23.2441 MeV
+  PbPb mass range:  dM = 1.50282 MeV,  dGamma = 16.0631 MeV
+  PbPb HF up:  dM = 0.467162 MeV,  dGamma = 0.551541 MeV
+  PbPb HF down:  dM = 0.467162 MeV,  dGamma = 0.551541 MeV
+  pp TnP U:  dM = 0.660681 MeV,  dGamma = 0.872326 MeV
+  pp TnP D:  dM = 0.661522 MeV,  dGamma = 1.22018 MeV
+  pp Aco Up:  dM = 0.590969 MeV,  dGamma = 0.295522 MeV
+  pp Aco Down:  dM = 0.523862 MeV,  dGamma = 0.413419 MeV
+  pp nobk:  dM = 1.2543 MeV,  dGamma = 24.0343 MeV
+  pp mass range:  dM = 0.639714 MeV,  dGamma = 0.658083 MeV
+  pp 1D pT:  dM = 0.804771 MeV,  dGamma = 2.92152 MeV
+  PbPb total syst:  dM = 5.69007 MeV,  dGamma = 28.3979 MeV
+  pp total syst:  dM = 1.84972 MeV,  dGamma = 24.2527 MeV
+  PbPb - pp TnP U:  dM = 0.623154 MeV,  dGamma = 0.462574 MeV
+  PbPb - pp TnP D:  dM = 0.178925 MeV,  dGamma = 0.657331 MeV
+  PbPb - pp Aco Up:  dM = 0.46885 MeV,  dGamma = 0.639719 MeV
+  PbPb - pp Aco Down:  dM = 0.680809 MeV,  dGamma = 5.6123 MeV
+  PbPb - pp no bk:  dM = 0.682512 MeV,  dGamma = 0.821119 MeV
+  PbPb - pp mass range:  dM = 0.985883 MeV,  dGamma = 16.2229 MeV
+  PbPb - pp HFup:  dM = 0.467162 MeV,  dGamma = 0.551541 MeV
+  PbPb - pp HFdown:  dM = 0.467162 MeV,  dGamma = 0.551541 MeV
+  PbPb - pp 1D_pT:  dM = 0.804771 MeV,  dGamma = 2.92152 MeV
+  PbPb - pp total syst:  dM = 5.57987 MeV,  dGamma = 16.6419 MeV
+
+=================================================
+centrality bins: 0 - 100   [sig_2_0_100]
+-------------------------------------------------
+  stat (PbPb):  dM = 35.5303 MeV,  dGamma = 61.4707 MeV
+  stat (pp):  dM = 8.92816 MeV,  dGamma = 15.3006 MeV
+  stat (PbPb - pp):  dM = 36.6349 MeV,  dGamma = 63.3463 MeV
+--- systematic sources ---
+  PbPb TnP U:  dM = 0.666812 MeV,  dGamma = 2.25351 MeV
+  PbPb TnP D:  dM = 0.606913 MeV,  dGamma = 0.356536 MeV
+  PbPb Aco Up:  dM = 0.696867 MeV,  dGamma = 1.2006 MeV
+  PbPb Aco Down:  dM = 0.667342 MeV,  dGamma = 4.68307 MeV
+  PbPb nobk:  dM = 1.6214 MeV,  dGamma = 22.2339 MeV
+  PbPb mass range:  dM = 1.38735 MeV,  dGamma = 17.0734 MeV
+  PbPb HF up:  dM = 0.665045 MeV,  dGamma = 1.19324 MeV
+  PbPb HF down:  dM = 0.665045 MeV,  dGamma = 1.19324 MeV
+  pp TnP U:  dM = 0.660418 MeV,  dGamma = 0.950094 MeV
+  pp TnP D:  dM = 0.660713 MeV,  dGamma = 1.14168 MeV
+  pp Aco Up:  dM = 0.453519 MeV,  dGamma = 0.510325 MeV
+  pp Aco Down:  dM = 0.0616161 MeV,  dGamma = 0.658507 MeV
+  pp nobk:  dM = 1.35305 MeV,  dGamma = 23.9559 MeV
+  pp mass range:  dM = 0.514382 MeV,  dGamma = 0.655994 MeV
+  pp 1D pT:  dM = 0.746094 MeV,  dGamma = 2.84241 MeV
+  PbPb total syst:  dM = 2.71139 MeV,  dGamma = 28.5426 MeV
+  pp total syst:  dM = 1.81521 MeV,  dGamma = 24.1652 MeV
+  PbPb - pp TnP U:  dM = 0.672895 MeV,  dGamma = 1.30621 MeV
+  PbPb - pp TnP D:  dM = 0.668416 MeV,  dGamma = 0.92446 MeV
+  PbPb - pp Aco Up:  dM = 0.736648 MeV,  dGamma = 1.09993 MeV
+  PbPb - pp Aco Down:  dM = 0.677039 MeV,  dGamma = 4.68045 MeV
+  PbPb - pp no bk:  dM = 0.715512 MeV,  dGamma = 1.72574 MeV
+  PbPb - pp mass range:  dM = 0.974486 MeV,  dGamma = 17.1548 MeV
+  PbPb - pp HFup:  dM = 0.665045 MeV,  dGamma = 1.19324 MeV
+  PbPb - pp HFdown:  dM = 0.665045 MeV,  dGamma = 1.19324 MeV
+  PbPb - pp 1D_pT:  dM = 0.746094 MeV,  dGamma = 2.84241 MeV
+  PbPb - pp total syst:  dM = 2.53308 MeV,  dGamma = 18.1439 MeV
+
+=================================================
+centrality bins: 0 - 6.5   [sig_1_0_6.5]
+-------------------------------------------------
+  stat (PbPb):  dM = 45.1947 MeV,  dGamma = 74.7672 MeV
+  stat (pp):  dM = 5.6513 MeV,  dGamma = 9.4782 MeV
+  stat (PbPb - pp):  dM = 45.5466 MeV,  dGamma = 75.3656 MeV
+--- systematic sources ---
+  PbPb TnP U:  dM = 0.728566 MeV,  dGamma = 1.8966 MeV
+  PbPb TnP D:  dM = 0.650845 MeV,  dGamma = 0.636752 MeV
+  PbPb Aco Up:  dM = 0.697451 MeV,  dGamma = 2.41194 MeV
+  PbPb Aco Down:  dM = 0.697809 MeV,  dGamma = 2.57358 MeV
+  PbPb nobk:  dM = 1.77745 MeV,  dGamma = 20.6979 MeV
+  PbPb mass range:  dM = 1.50088 MeV,  dGamma = 3.61615 MeV
+  PbPb HF up:  dM = 2.12669 MeV,  dGamma = 8.10906 MeV
+  PbPb HF down:  dM = 2.78728 MeV,  dGamma = 3.47112 MeV
+  pp TnP U:  dM = 0.660681 MeV,  dGamma = 0.872326 MeV
+  pp TnP D:  dM = 0.661522 MeV,  dGamma = 1.22018 MeV
+  pp Aco Up:  dM = 0.590969 MeV,  dGamma = 0.295522 MeV
+  pp Aco Down:  dM = 0.523862 MeV,  dGamma = 0.413419 MeV
+  pp nobk:  dM = 1.2543 MeV,  dGamma = 24.0343 MeV
+  pp mass range:  dM = 0.639714 MeV,  dGamma = 0.658083 MeV
+  pp 1D pT:  dM = 0.804771 MeV,  dGamma = 2.92152 MeV
+  PbPb total syst:  dM = 4.32766 MeV,  dGamma = 23.0108 MeV
+  pp total syst:  dM = 1.84972 MeV,  dGamma = 24.2527 MeV
+  PbPb - pp TnP U:  dM = 0.691525 MeV,  dGamma = 1.03567 MeV
+  PbPb - pp TnP D:  dM = 0.704339 MeV,  dGamma = 1.75675 MeV
+  PbPb - pp Aco Up:  dM = 0.691674 MeV,  dGamma = 2.37389 MeV
+  PbPb - pp Aco Down:  dM = 0.719881 MeV,  dGamma = 2.49305 MeV
+  PbPb - pp no bk:  dM = 0.873479 MeV,  dGamma = 3.3384 MeV
+  PbPb - pp mass range:  dM = 2.06698 MeV,  dGamma = 3.46439 MeV
+  PbPb - pp HFup:  dM = 2.12669 MeV,  dGamma = 8.10906 MeV
+  PbPb - pp HFdown:  dM = 2.78728 MeV,  dGamma = 3.47112 MeV
+  PbPb - pp 1D_pT:  dM = 0.804771 MeV,  dGamma = 2.92152 MeV
+  PbPb - pp total syst:  dM = 4.36647 MeV,  dGamma = 10.8955 MeV
+
+=================================================
+centrality bins: 0 - 6.5   [sig_2_0_6.5]
+-------------------------------------------------
+  stat (PbPb):  dM = 72.3324 MeV,  dGamma = 120.578 MeV
+  stat (pp):  dM = 8.92816 MeV,  dGamma = 15.3006 MeV
+  stat (PbPb - pp):  dM = 72.8814 MeV,  dGamma = 121.545 MeV
+--- systematic sources ---
+  PbPb TnP U:  dM = 0.698114 MeV,  dGamma = 3.2104 MeV
+  PbPb TnP D:  dM = 0.694847 MeV,  dGamma = 1.85293 MeV
+  PbPb Aco Up:  dM = 0.73585 MeV,  dGamma = 3.72836 MeV
+  PbPb Aco Down:  dM = 0.718699 MeV,  dGamma = 1.26729 MeV
+  PbPb nobk:  dM = 1.86644 MeV,  dGamma = 19.3811 MeV
+  PbPb mass range:  dM = 1.56594 MeV,  dGamma = 2.31909 MeV
+  PbPb HF up:  dM = 2.03767 MeV,  dGamma = 9.42523 MeV
+  PbPb HF down:  dM = 2.70557 MeV,  dGamma = 4.77434 MeV
+  pp TnP U:  dM = 0.660418 MeV,  dGamma = 0.950094 MeV
+  pp TnP D:  dM = 0.660713 MeV,  dGamma = 1.14168 MeV
+  pp Aco Up:  dM = 0.453519 MeV,  dGamma = 0.510325 MeV
+  pp Aco Down:  dM = 0.0616161 MeV,  dGamma = 0.658507 MeV
+  pp nobk:  dM = 1.35305 MeV,  dGamma = 23.9559 MeV
+  pp mass range:  dM = 0.514382 MeV,  dGamma = 0.655994 MeV
+  pp 1D pT:  dM = 0.746094 MeV,  dGamma = 2.84241 MeV
+  PbPb total syst:  dM = 4.29381 MeV,  dGamma = 22.7341 MeV
+  pp total syst:  dM = 1.81521 MeV,  dGamma = 24.1652 MeV
+  PbPb - pp TnP U:  dM = 0.713818 MeV,  dGamma = 2.26213 MeV
+  PbPb - pp TnP D:  dM = 0.715851 MeV,  dGamma = 2.99303 MeV
+  PbPb - pp Aco Up:  dM = 0.687645 MeV,  dGamma = 3.61173 MeV
+  PbPb - pp Aco Down:  dM = 0.701936 MeV,  dGamma = 1.26164 MeV
+  PbPb - pp no bk:  dM = 0.86465 MeV,  dGamma = 4.5756 MeV
+  PbPb - pp mass range:  dM = 2.02823 MeV,  dGamma = 2.25336 MeV
+  PbPb - pp HFup:  dM = 2.03767 MeV,  dGamma = 9.42523 MeV
+  PbPb - pp HFdown:  dM = 2.70557 MeV,  dGamma = 4.77434 MeV
+  PbPb - pp 1D_pT:  dM = 0.746094 MeV,  dGamma = 2.84241 MeV
+  PbPb - pp total syst:  dM = 4.23474 MeV,  dGamma = 12.9487 MeV
+
+=================================================
+centrality bins: 6.5 - 14.5   [sig_1_6.5_14.5]
+-------------------------------------------------
+  stat (PbPb):  dM = 44.2845 MeV,  dGamma = 76.0443 MeV
+  stat (pp):  dM = 5.6513 MeV,  dGamma = 9.4782 MeV
+  stat (PbPb - pp):  dM = 44.6436 MeV,  dGamma = 76.6327 MeV
+--- systematic sources ---
+  PbPb TnP U:  dM = 0.708893 MeV,  dGamma = 2.51797 MeV
+  PbPb TnP D:  dM = 0.69195 MeV,  dGamma = 1.02874 MeV
+  PbPb Aco Up:  dM = 1.4613 MeV,  dGamma = 0.95123 MeV
+  PbPb Aco Down:  dM = 0.707801 MeV,  dGamma = 2.19343 MeV
+  PbPb nobk:  dM = 1.96658 MeV,  dGamma = 26.9139 MeV
+  PbPb mass range:  dM = 2.48083 MeV,  dGamma = 24.2959 MeV
+  PbPb HF up:  dM = 1.28818 MeV,  dGamma = 4.35331 MeV
+  PbPb HF down:  dM = 2.35525 MeV,  dGamma = 4.94655 MeV
+  pp TnP U:  dM = 0.660681 MeV,  dGamma = 0.872326 MeV
+  pp TnP D:  dM = 0.661522 MeV,  dGamma = 1.22018 MeV
+  pp Aco Up:  dM = 0.590969 MeV,  dGamma = 0.295522 MeV
+  pp Aco Down:  dM = 0.523862 MeV,  dGamma = 0.413419 MeV
+  pp nobk:  dM = 1.2543 MeV,  dGamma = 24.0343 MeV
+  pp mass range:  dM = 0.639714 MeV,  dGamma = 0.658083 MeV
+  pp 1D pT:  dM = 0.804771 MeV,  dGamma = 2.92152 MeV
+  PbPb total syst:  dM = 4.65257 MeV,  dGamma = 36.9568 MeV
+  pp total syst:  dM = 1.84972 MeV,  dGamma = 24.2527 MeV
+  PbPb - pp TnP U:  dM = 0.686041 MeV,  dGamma = 1.64801 MeV
+  PbPb - pp TnP D:  dM = 0.508425 MeV,  dGamma = 0.510788 MeV
+  PbPb - pp Aco Up:  dM = 1.44096 MeV,  dGamma = 0.924573 MeV
+  PbPb - pp Aco Down:  dM = 0.687943 MeV,  dGamma = 2.11186 MeV
+  PbPb - pp no bk:  dM = 1.01107 MeV,  dGamma = 2.88486 MeV
+  PbPb - pp mass range:  dM = 1.89239 MeV,  dGamma = 24.4558 MeV
+  PbPb - pp HFup:  dM = 1.28818 MeV,  dGamma = 4.35331 MeV
+  PbPb - pp HFdown:  dM = 2.35525 MeV,  dGamma = 4.94655 MeV
+  PbPb - pp 1D_pT:  dM = 0.804771 MeV,  dGamma = 2.92152 MeV
+  PbPb - pp total syst:  dM = 4.07416 MeV,  dGamma = 25.736 MeV
+
+=================================================
+centrality bins: 6.5 - 14.5   [sig_2_6.5_14.5]
+-------------------------------------------------
+  stat (PbPb):  dM = 71.9328 MeV,  dGamma = 122.258 MeV
+  stat (pp):  dM = 8.92816 MeV,  dGamma = 15.3006 MeV
+  stat (PbPb - pp):  dM = 72.4848 MeV,  dGamma = 123.212 MeV
+--- systematic sources ---
+  PbPb TnP U:  dM = 0.683583 MeV,  dGamma = 3.29731 MeV
+  PbPb TnP D:  dM = 0.550504 MeV,  dGamma = 0.469701 MeV
+  PbPb Aco Up:  dM = 1.58523 MeV,  dGamma = 1.59991 MeV
+  PbPb Aco Down:  dM = 0.679246 MeV,  dGamma = 1.41441 MeV
+  PbPb nobk:  dM = 2.04737 MeV,  dGamma = 26.1338 MeV
+  PbPb mass range:  dM = 2.3985 MeV,  dGamma = 25.076 MeV
+  PbPb HF up:  dM = 1.21185 MeV,  dGamma = 3.5748 MeV
+  PbPb HF down:  dM = 2.432 MeV,  dGamma = 4.17146 MeV
+  pp TnP U:  dM = 0.660418 MeV,  dGamma = 0.950094 MeV
+  pp TnP D:  dM = 0.660713 MeV,  dGamma = 1.14168 MeV
+  pp Aco Up:  dM = 0.453519 MeV,  dGamma = 0.510325 MeV
+  pp Aco Down:  dM = 0.0616161 MeV,  dGamma = 0.658507 MeV
+  pp nobk:  dM = 1.35305 MeV,  dGamma = 23.9559 MeV
+  pp mass range:  dM = 0.514382 MeV,  dGamma = 0.655994 MeV
+  pp 1D pT:  dM = 0.746094 MeV,  dGamma = 2.84241 MeV
+  PbPb total syst:  dM = 4.50643 MeV,  dGamma = 36.8157 MeV
+  pp total syst:  dM = 1.81521 MeV,  dGamma = 24.1652 MeV
+  PbPb - pp TnP U:  dM = 0.697027 MeV,  dGamma = 2.3486 MeV
+  PbPb - pp TnP D:  dM = 0.680241 MeV,  dGamma = 0.921701 MeV
+  PbPb - pp Aco Up:  dM = 1.45933 MeV,  dGamma = 1.48797 MeV
+  PbPb - pp Aco Down:  dM = 0.691646 MeV,  dGamma = 1.41336 MeV
+  PbPb - pp no bk:  dM = 0.980244 MeV,  dGamma = 2.18865 MeV
+  PbPb - pp mass range:  dM = 1.91958 MeV,  dGamma = 25.1575 MeV
+  PbPb - pp HFup:  dM = 1.21185 MeV,  dGamma = 3.5748 MeV
+  PbPb - pp HFdown:  dM = 2.432 MeV,  dGamma = 4.17146 MeV
+  PbPb - pp 1D_pT:  dM = 0.746094 MeV,  dGamma = 2.84241 MeV
+  PbPb - pp total syst:  dM = 3.89885 MeV,  dGamma = 26.1472 MeV
+
+=================================================
+centrality bins: 14.5 - 26.5   [sig_1_14.5_26.5]
+-------------------------------------------------
+  stat (PbPb):  dM = 44.2281 MeV,  dGamma = 74.3207 MeV
+  stat (pp):  dM = 5.6513 MeV,  dGamma = 9.4782 MeV
+  stat (PbPb - pp):  dM = 44.5877 MeV,  dGamma = 74.9226 MeV
+--- systematic sources ---
+  PbPb TnP U:  dM = 0.687825 MeV,  dGamma = 2.76966 MeV
+  PbPb TnP D:  dM = 0.51489 MeV,  dGamma = 0.640646 MeV
+  PbPb Aco Up:  dM = 1.9221 MeV,  dGamma = 1.66944 MeV
+  PbPb Aco Down:  dM = 0.689181 MeV,  dGamma = 6.45246 MeV
+  PbPb nobk:  dM = 0.676358 MeV,  dGamma = 19.0096 MeV
+  PbPb mass range:  dM = 1.65523 MeV,  dGamma = 12.5798 MeV
+  PbPb HF up:  dM = 2.63356 MeV,  dGamma = 1.47263 MeV
+  PbPb HF down:  dM = 1.2432 MeV,  dGamma = 1.12102 MeV
+  pp TnP U:  dM = 0.660681 MeV,  dGamma = 0.872326 MeV
+  pp TnP D:  dM = 0.661522 MeV,  dGamma = 1.22018 MeV
+  pp Aco Up:  dM = 0.590969 MeV,  dGamma = 0.295522 MeV
+  pp Aco Down:  dM = 0.523862 MeV,  dGamma = 0.413419 MeV
+  pp nobk:  dM = 1.2543 MeV,  dGamma = 24.0343 MeV
+  pp mass range:  dM = 0.639714 MeV,  dGamma = 0.658083 MeV
+  pp 1D pT:  dM = 0.804771 MeV,  dGamma = 2.92152 MeV
+  PbPb total syst:  dM = 6.04486 MeV,  dGamma = 23.4186 MeV
+  pp total syst:  dM = 1.84972 MeV,  dGamma = 24.2527 MeV
+  PbPb - pp TnP U:  dM = 0.672028 MeV,  dGamma = 1.89883 MeV
+  PbPb - pp TnP D:  dM = 0.732727 MeV,  dGamma = 1.07156 MeV
+  PbPb - pp Aco Up:  dM = 1.93862 MeV,  dGamma = 1.63549 MeV
+  PbPb - pp Aco Down:  dM = 0.673582 MeV,  dGamma = 6.37139 MeV
+  PbPb - pp no bk:  dM = 1.12301 MeV,  dGamma = 5.02605 MeV
+  PbPb - pp mass range:  dM = 1.11654 MeV,  dGamma = 12.7395 MeV
+  PbPb - pp HFup:  dM = 2.63356 MeV,  dGamma = 1.47263 MeV
+  PbPb - pp HFdown:  dM = 1.2432 MeV,  dGamma = 1.12102 MeV
+  PbPb - pp 1D_pT:  dM = 0.804771 MeV,  dGamma = 2.92152 MeV
+  PbPb - pp total syst:  dM = 6.04355 MeV,  dGamma = 14.8234 MeV
+
+=================================================
+centrality bins: 14.5 - 26.5   [sig_2_14.5_26.5]
+-------------------------------------------------
+  stat (PbPb):  dM = 71.4089 MeV,  dGamma = 120.287 MeV
+  stat (pp):  dM = 8.92816 MeV,  dGamma = 15.3006 MeV
+  stat (PbPb - pp):  dM = 71.9648 MeV,  dGamma = 121.256 MeV
+--- systematic sources ---
+  PbPb TnP U:  dM = 0.671682 MeV,  dGamma = 3.37727 MeV
+  PbPb TnP D:  dM = 0.645497 MeV,  dGamma = 0.471849 MeV
+  PbPb Aco Up:  dM = 1.6339 MeV,  dGamma = 2.23226 MeV
+  PbPb Aco Down:  dM = 0.672003 MeV,  dGamma = 5.84452 MeV
+  PbPb nobk:  dM = 0.816981 MeV,  dGamma = 18.4017 MeV
+  PbPb mass range:  dM = 1.35769 MeV,  dGamma = 13.1876 MeV
+  PbPb HF up:  dM = 2.95252 MeV,  dGamma = 0.980343 MeV
+  PbPb HF down:  dM = 1.01941 MeV,  dGamma = 1.63961 MeV
+  pp TnP U:  dM = 0.660418 MeV,  dGamma = 0.950094 MeV
+  pp TnP D:  dM = 0.660713 MeV,  dGamma = 1.14168 MeV
+  pp Aco Up:  dM = 0.453519 MeV,  dGamma = 0.510325 MeV
+  pp Aco Down:  dM = 0.0616161 MeV,  dGamma = 0.658507 MeV
+  pp nobk:  dM = 1.35305 MeV,  dGamma = 23.9559 MeV
+  pp mass range:  dM = 0.514382 MeV,  dGamma = 0.655994 MeV
+  pp 1D pT:  dM = 0.746094 MeV,  dGamma = 2.84241 MeV
+  PbPb total syst:  dM = 4.92644 MeV,  dGamma = 23.4659 MeV
+  pp total syst:  dM = 1.81521 MeV,  dGamma = 24.1652 MeV
+  PbPb - pp TnP U:  dM = 0.663762 MeV,  dGamma = 2.42785 MeV
+  PbPb - pp TnP D:  dM = 0.679005 MeV,  dGamma = 1.57712 MeV
+  PbPb - pp Aco Up:  dM = 1.75251 MeV,  dGamma = 2.12417 MeV
+  PbPb - pp Aco Down:  dM = 0.664049 MeV,  dGamma = 5.84185 MeV
+  PbPb - pp no bk:  dM = 0.957598 MeV,  dGamma = 5.55479 MeV
+  PbPb - pp mass range:  dM = 0.950047 MeV,  dGamma = 13.269 MeV
+  PbPb - pp HFup:  dM = 2.95252 MeV,  dGamma = 0.980343 MeV
+  PbPb - pp HFdown:  dM = 1.01941 MeV,  dGamma = 1.63961 MeV
+  PbPb - pp 1D_pT:  dM = 0.746094 MeV,  dGamma = 2.84241 MeV
+  PbPb - pp total syst:  dM = 5.12266 MeV,  dGamma = 15.6667 MeV
+
+=================================================
+centrality bins: 26.5 - 100   [sig_1_26.5_100]
+-------------------------------------------------
+  stat (PbPb):  dM = 43.2621 MeV,  dGamma = 74.27 MeV
+  stat (pp):  dM = 5.6513 MeV,  dGamma = 9.4782 MeV
+  stat (PbPb - pp):  dM = 43.6296 MeV,  dGamma = 74.8723 MeV
+--- systematic sources ---
+  PbPb TnP U:  dM = 0.665789 MeV,  dGamma = 2.11834 MeV
+  PbPb TnP D:  dM = 0.647043 MeV,  dGamma = 0.585972 MeV
+  PbPb Aco Up:  dM = 1.3336 MeV,  dGamma = 1.1742 MeV
+  PbPb Aco Down:  dM = 0.727883 MeV,  dGamma = 8.28405 MeV
+  PbPb nobk:  dM = 1.92929 MeV,  dGamma = 27.3578 MeV
+  PbPb mass range:  dM = 1.15236 MeV,  dGamma = 13.979 MeV
+  PbPb HF up:  dM = 1.4136 MeV,  dGamma = 4.23877 MeV
+  PbPb HF down:  dM = 1.20759 MeV,  dGamma = 0.80188 MeV
+  pp TnP U:  dM = 0.660681 MeV,  dGamma = 0.872326 MeV
+  pp TnP D:  dM = 0.661522 MeV,  dGamma = 1.22018 MeV
+  pp Aco Up:  dM = 0.590969 MeV,  dGamma = 0.295522 MeV
+  pp Aco Down:  dM = 0.523862 MeV,  dGamma = 0.413419 MeV
+  pp nobk:  dM = 1.2543 MeV,  dGamma = 24.0343 MeV
+  pp mass range:  dM = 0.639714 MeV,  dGamma = 0.658083 MeV
+  pp 1D pT:  dM = 0.804771 MeV,  dGamma = 2.92152 MeV
+  PbPb total syst:  dM = 7.03515 MeV,  dGamma = 31.5527 MeV
+  pp total syst:  dM = 1.84972 MeV,  dGamma = 24.2527 MeV
+  PbPb - pp TnP U:  dM = 0.660003 MeV,  dGamma = 1.24723 MeV
+  PbPb - pp TnP D:  dM = 0.673 MeV,  dGamma = 0.736276 MeV
+  PbPb - pp Aco Up:  dM = 1.3475 MeV,  dGamma = 1.14475 MeV
+  PbPb - pp Aco Down:  dM = 0.703518 MeV,  dGamma = 8.20297 MeV
+  PbPb - pp no bk:  dM = 0.985277 MeV,  dGamma = 3.32667 MeV
+  PbPb - pp mass range:  dM = 0.736332 MeV,  dGamma = 14.1388 MeV
+  PbPb - pp HFup:  dM = 1.4136 MeV,  dGamma = 4.23877 MeV
+  PbPb - pp HFdown:  dM = 1.20759 MeV,  dGamma = 0.80188 MeV
+  PbPb - pp 1D_pT:  dM = 0.804771 MeV,  dGamma = 2.92152 MeV
+  PbPb - pp total syst:  dM = 6.88742 MeV,  dGamma = 16.3118 MeV
+
+=================================================
+centrality bins: 26.5 - 100   [sig_2_26.5_100]
+-------------------------------------------------
+  stat (PbPb):  dM = 69.39 MeV,  dGamma = 121.168 MeV
+  stat (pp):  dM = 8.92816 MeV,  dGamma = 15.3006 MeV
+  stat (PbPb - pp):  dM = 69.962 MeV,  dGamma = 122.13 MeV
+--- systematic sources ---
+  PbPb TnP U:  dM = 0.68951 MeV,  dGamma = 3.94756 MeV
+  PbPb TnP D:  dM = 0.666682 MeV,  dGamma = 1.30312 MeV
+  PbPb Aco Up:  dM = 1.49576 MeV,  dGamma = 2.903 MeV
+  PbPb Aco Down:  dM = 0.778882 MeV,  dGamma = 6.45485 MeV
+  PbPb nobk:  dM = 1.82859 MeV,  dGamma = 25.5285 MeV
+  PbPb mass range:  dM = 1.24216 MeV,  dGamma = 15.8083 MeV
+  PbPb HF up:  dM = 1.5153 MeV,  dGamma = 6.06561 MeV
+  PbPb HF down:  dM = 1.22641 MeV,  dGamma = 2.37571 MeV
+  pp TnP U:  dM = 0.660418 MeV,  dGamma = 0.950094 MeV
+  pp TnP D:  dM = 0.660713 MeV,  dGamma = 1.14168 MeV
+  pp Aco Up:  dM = 0.453519 MeV,  dGamma = 0.510325 MeV
+  pp Aco Down:  dM = 0.0616161 MeV,  dGamma = 0.658507 MeV
+  pp nobk:  dM = 1.35305 MeV,  dGamma = 23.9559 MeV
+  pp mass range:  dM = 0.514382 MeV,  dGamma = 0.655994 MeV
+  pp 1D pT:  dM = 0.746094 MeV,  dGamma = 2.84241 MeV
+  PbPb total syst:  dM = 4.14921 MeV,  dGamma = 31.5253 MeV
+  pp total syst:  dM = 1.81521 MeV,  dGamma = 24.1652 MeV
+  PbPb - pp TnP U:  dM = 0.705041 MeV,  dGamma = 2.99851 MeV
+  PbPb - pp TnP D:  dM = 0.662131 MeV,  dGamma = 2.4432 MeV
+  PbPb - pp Aco Up:  dM = 1.61311 MeV,  dGamma = 2.79063 MeV
+  PbPb - pp Aco Down:  dM = 0.807237 MeV,  dGamma = 6.45223 MeV
+  PbPb - pp no bk:  dM = 0.816133 MeV,  dGamma = 1.5864 MeV
+  PbPb - pp mass range:  dM = 0.858431 MeV,  dGamma = 15.8897 MeV
+  PbPb - pp HFup:  dM = 1.5153 MeV,  dGamma = 6.06561 MeV
+  PbPb - pp HFdown:  dM = 1.22641 MeV,  dGamma = 2.37571 MeV
+  PbPb - pp 1D_pT:  dM = 0.746094 MeV,  dGamma = 2.84241 MeV
+  PbPb - pp total syst:  dM = 4.01494 MeV,  dGamma = 18.6259 MeV
+
+=================================================
+centrality bins: 0 - 15   [sig_1_0_15]
+-------------------------------------------------
+  stat (PbPb):  dM = 30.892 MeV,  dGamma = 54.3264 MeV
+  stat (pp):  dM = 5.6513 MeV,  dGamma = 9.4782 MeV
+  stat (PbPb - pp):  dM = 31.4047 MeV,  dGamma = 55.147 MeV
+--- systematic sources ---
+  PbPb TnP U:  dM = 0.671446 MeV,  dGamma = 2.2419 MeV
+  PbPb TnP D:  dM = 0.640387 MeV,  dGamma = 0.453298 MeV
+  PbPb Aco Up:  dM = 0.963223 MeV,  dGamma = 1.73277 MeV
+  PbPb Aco Down:  dM = 0.773239 MeV,  dGamma = 1.99613 MeV
+  PbPb nobk:  dM = 1.492 MeV,  dGamma = 22.1346 MeV
+  PbPb mass range:  dM = 0.784561 MeV,  dGamma = 7.34301 MeV
+  PbPb HF up:  dM = 1.15572 MeV,  dGamma = 1.26124 MeV
+  PbPb HF down:  dM = 0.963223 MeV,  dGamma = 1.73277 MeV
+  pp TnP U:  dM = 0.660681 MeV,  dGamma = 0.872326 MeV
+  pp TnP D:  dM = 0.661522 MeV,  dGamma = 1.22018 MeV
+  pp Aco Up:  dM = 0.590969 MeV,  dGamma = 0.295522 MeV
+  pp Aco Down:  dM = 0.523862 MeV,  dGamma = 0.413419 MeV
+  pp nobk:  dM = 1.2543 MeV,  dGamma = 24.0343 MeV
+  pp mass range:  dM = 0.639714 MeV,  dGamma = 0.658083 MeV
+  pp 1D pT:  dM = 0.804771 MeV,  dGamma = 2.92152 MeV
+  PbPb total syst:  dM = 2.56686 MeV,  dGamma = 23.6015 MeV
+  pp total syst:  dM = 1.84972 MeV,  dGamma = 24.2527 MeV
+  PbPb - pp TnP U:  dM = 0.662181 MeV,  dGamma = 1.37094 MeV
+  PbPb - pp TnP D:  dM = 0.660661 MeV,  dGamma = 0.817605 MeV
+  PbPb - pp Aco Up:  dM = 0.948813 MeV,  dGamma = 1.69518 MeV
+  PbPb - pp Aco Down:  dM = 0.742858 MeV,  dGamma = 1.91426 MeV
+  PbPb - pp no bk:  dM = 0.706986 MeV,  dGamma = 1.90194 MeV
+  PbPb - pp mass range:  dM = 0.686327 MeV,  dGamma = 7.5028 MeV
+  PbPb - pp HFup:  dM = 1.15572 MeV,  dGamma = 1.26124 MeV
+  PbPb - pp HFdown:  dM = 0.963223 MeV,  dGamma = 1.73277 MeV
+  PbPb - pp 1D_pT:  dM = 0.804771 MeV,  dGamma = 2.92152 MeV
+  PbPb - pp total syst:  dM = 2.30036 MeV,  dGamma = 8.84095 MeV
+
+=================================================
+centrality bins: 0 - 15   [sig_2_0_15]
+-------------------------------------------------
+  stat (PbPb):  dM = 50.7094 MeV,  dGamma = 85.3962 MeV
+  stat (pp):  dM = 8.92816 MeV,  dGamma = 15.3006 MeV
+  stat (PbPb - pp):  dM = 51.4894 MeV,  dGamma = 86.7561 MeV
+--- systematic sources ---
+  PbPb TnP U:  dM = 0.672825 MeV,  dGamma = 2.84448 MeV
+  PbPb TnP D:  dM = 0.559341 MeV,  dGamma = 0.424666 MeV
+  PbPb Aco Up:  dM = 0.974428 MeV,  dGamma = 2.32399 MeV
+  PbPb Aco Down:  dM = 0.763513 MeV,  dGamma = 1.40234 MeV
+  PbPb nobk:  dM = 1.48749 MeV,  dGamma = 21.5319 MeV
+  PbPb mass range:  dM = 0.787413 MeV,  dGamma = 7.94573 MeV
+  PbPb HF up:  dM = 1.1856 MeV,  dGamma = 1.81661 MeV
+  PbPb HF down:  dM = 0.974428 MeV,  dGamma = 2.32399 MeV
+  pp TnP U:  dM = 0.660418 MeV,  dGamma = 0.950094 MeV
+  pp TnP D:  dM = 0.660713 MeV,  dGamma = 1.14168 MeV
+  pp Aco Up:  dM = 0.453519 MeV,  dGamma = 0.510325 MeV
+  pp Aco Down:  dM = 0.0616161 MeV,  dGamma = 0.658507 MeV
+  pp nobk:  dM = 1.35305 MeV,  dGamma = 23.9559 MeV
+  pp mass range:  dM = 0.514382 MeV,  dGamma = 0.655994 MeV
+  pp 1D pT:  dM = 0.746094 MeV,  dGamma = 2.84241 MeV
+  PbPb total syst:  dM = 2.5671 MeV,  dGamma = 23.4297 MeV
+  pp total syst:  dM = 1.81521 MeV,  dGamma = 24.1652 MeV
+  PbPb - pp TnP U:  dM = 0.682786 MeV,  dGamma = 1.896 MeV
+  PbPb - pp TnP D:  dM = 0.679707 MeV,  dGamma = 1.34318 MeV
+  PbPb - pp Aco Up:  dM = 0.882068 MeV,  dGamma = 2.20593 MeV
+  PbPb - pp Aco Down:  dM = 0.788145 MeV,  dGamma = 1.40285 MeV
+  PbPb - pp no bk:  dM = 0.675418 MeV,  dGamma = 2.42434 MeV
+  PbPb - pp mass range:  dM = 0.663231 MeV,  dGamma = 8.02711 MeV
+  PbPb - pp HFup:  dM = 1.1856 MeV,  dGamma = 1.81661 MeV
+  PbPb - pp HFdown:  dM = 0.974428 MeV,  dGamma = 2.32399 MeV
+  PbPb - pp 1D_pT:  dM = 0.746094 MeV,  dGamma = 2.84241 MeV
+  PbPb - pp total syst:  dM = 2.24769 MeV,  dGamma = 9.77513 MeV
+
+=================================================
+centrality bins: 15 - 100   [sig_1_15_100]
+-------------------------------------------------
+  stat (PbPb):  dM = 31.2786 MeV,  dGamma = 52.9389 MeV
+  stat (pp):  dM = 5.6513 MeV,  dGamma = 9.4782 MeV
+  stat (PbPb - pp):  dM = 31.785 MeV,  dGamma = 53.7807 MeV
+--- systematic sources ---
+  PbPb TnP U:  dM = 0.734541 MeV,  dGamma = 1.90473 MeV
+  PbPb TnP D:  dM = 0.660953 MeV,  dGamma = 0.663667 MeV
+  PbPb Aco Up:  dM = 1.79299 MeV,  dGamma = 1.21555 MeV
+  PbPb Aco Down:  dM = 0.743304 MeV,  dGamma = 7.72752 MeV
+  PbPb nobk:  dM = 0.956361 MeV,  dGamma = 24.1959 MeV
+  PbPb mass range:  dM = 2.14526 MeV,  dGamma = 18.7814 MeV
+  PbPb HF up:  dM = 1.22679 MeV,  dGamma = 0.823514 MeV
+  PbPb HF down:  dM = 1.22679 MeV,  dGamma = 0.823514 MeV
+  pp TnP U:  dM = 0.660681 MeV,  dGamma = 0.872326 MeV
+  pp TnP D:  dM = 0.661522 MeV,  dGamma = 1.22018 MeV
+  pp Aco Up:  dM = 0.590969 MeV,  dGamma = 0.295522 MeV
+  pp Aco Down:  dM = 0.523862 MeV,  dGamma = 0.413419 MeV
+  pp nobk:  dM = 1.2543 MeV,  dGamma = 24.0343 MeV
+  pp mass range:  dM = 0.639714 MeV,  dGamma = 0.658083 MeV
+  pp 1D pT:  dM = 0.804771 MeV,  dGamma = 2.92152 MeV
+  PbPb total syst:  dM = 7.25922 MeV,  dGamma = 30.9807 MeV
+  pp total syst:  dM = 1.84972 MeV,  dGamma = 24.2527 MeV
+  PbPb - pp TnP U:  dM = 0.695477 MeV,  dGamma = 1.04461 MeV
+  PbPb - pp TnP D:  dM = 0.667384 MeV,  dGamma = 0.701161 MeV
+  PbPb - pp Aco Up:  dM = 1.80931 MeV,  dGamma = 1.18535 MeV
+  PbPb - pp Aco Down:  dM = 0.716413 MeV,  dGamma = 7.64644 MeV
+  PbPb - pp no bk:  dM = 0.456613 MeV,  dGamma = 0.626593 MeV
+  PbPb - pp mass range:  dM = 1.56904 MeV,  dGamma = 18.9412 MeV
+  PbPb - pp HFup:  dM = 1.22679 MeV,  dGamma = 0.823514 MeV
+  PbPb - pp HFdown:  dM = 1.22679 MeV,  dGamma = 0.823514 MeV
+  PbPb - pp 1D_pT:  dM = 0.804771 MeV,  dGamma = 2.92152 MeV
+  PbPb - pp total syst:  dM = 7.11025 MeV,  dGamma = 19.6311 MeV
+
+=================================================
+centrality bins: 15 - 100   [sig_2_15_100]
+-------------------------------------------------
+  stat (PbPb):  dM = 50.3086 MeV,  dGamma = 86.7685 MeV
+  stat (pp):  dM = 8.92816 MeV,  dGamma = 15.3006 MeV
+  stat (PbPb - pp):  dM = 51.0947 MeV,  dGamma = 88.1072 MeV
+--- systematic sources ---
+  PbPb TnP U:  dM = 0.706339 MeV,  dGamma = 2.4865 MeV
+  PbPb TnP D:  dM = 0.265322 MeV,  dGamma = 0.658445 MeV
+  PbPb Aco Up:  dM = 1.74079 MeV,  dGamma = 1.72686 MeV
+  PbPb Aco Down:  dM = 0.709313 MeV,  dGamma = 7.14307 MeV
+  PbPb nobk:  dM = 1.01715 MeV,  dGamma = 23.6115 MeV
+  PbPb mass range:  dM = 2.06768 MeV,  dGamma = 19.3658 MeV
+  PbPb HF up:  dM = 1.11173 MeV,  dGamma = 0.659495 MeV
+  PbPb HF down:  dM = 1.11173 MeV,  dGamma = 0.659495 MeV
+  pp TnP U:  dM = 0.660418 MeV,  dGamma = 0.950094 MeV
+  pp TnP D:  dM = 0.660713 MeV,  dGamma = 1.14168 MeV
+  pp Aco Up:  dM = 0.453519 MeV,  dGamma = 0.510325 MeV
+  pp Aco Down:  dM = 0.0616161 MeV,  dGamma = 0.658507 MeV
+  pp nobk:  dM = 1.35305 MeV,  dGamma = 23.9559 MeV
+  pp mass range:  dM = 0.514382 MeV,  dGamma = 0.655994 MeV
+  pp 1D pT:  dM = 0.746094 MeV,  dGamma = 2.84241 MeV
+  PbPb total syst:  dM = 5.85507 MeV,  dGamma = 31.0663 MeV
+  pp total syst:  dM = 1.81521 MeV,  dGamma = 24.1652 MeV
+  PbPb - pp TnP U:  dM = 0.718255 MeV,  dGamma = 1.54177 MeV
+  PbPb - pp TnP D:  dM = 0.709569 MeV,  dGamma = 1.16939 MeV
+  PbPb - pp Aco Up:  dM = 1.86107 MeV,  dGamma = 1.62509 MeV
+  PbPb - pp Aco Down:  dM = 0.729712 MeV,  dGamma = 7.14043 MeV
+  PbPb - pp no bk:  dM = 0.58917 MeV,  dGamma = 0.609975 MeV
+  PbPb - pp mass range:  dM = 1.59883 MeV,  dGamma = 19.4472 MeV
+  PbPb - pp HFup:  dM = 1.11173 MeV,  dGamma = 0.659495 MeV
+  PbPb - pp HFdown:  dM = 1.11173 MeV,  dGamma = 0.659495 MeV
+  PbPb - pp 1D_pT:  dM = 0.746094 MeV,  dGamma = 2.84241 MeV
+  PbPb - pp total syst:  dM = 6.01554 MeV,  dGamma = 20.2897 MeV
+==============================
+This is HI_dM_chi2_raw_nominal
+0-100% : value = 0
+0-100% : stat  = 0.0218766
+0-100% : syst  = 0
+0-10% : value = 0
+0-10% : stat  = 0.0364541
+0-10% : syst  = 0
+10-20% : value = 0
+10-20% : stat  = 0.0445291
+10-20% : syst  = 0
+20-30% : value = 0
+20-30% : stat  = 0.050269
+20-30% : syst  = 0
+30-100% : value = 0
+30-100% : stat  = 0.0488275
+30-100% : syst  = 0
+
+==============================
+This is HI_dM_chi2_raw_tnpU
+0-100% : value = 0.000688914
+0-100% : stat  = 0.0218766
+0-100% : syst  = 0.000688914
+0-10% : value = 0.000668265
+0-10% : stat  = 0.0364541
+0-10% : syst  = 0.000668265
+10-20% : value = 0.000734469
+10-20% : stat  = 0.0445291
+10-20% : syst  = 0.000734469
+20-30% : value = 0.000666953
+20-30% : stat  = 0.050269
+20-30% : syst  = 0.000666953
+30-100% : value = 0.000664694
+30-100% : stat  = 0.0488275
+30-100% : syst  = 0.000664694
+
+==============================
+This is HI_dM_chi2_raw_tnpD
+0-100% : value = 0.000688755
+0-100% : stat  = 0.0218766
+0-100% : syst  = 0.000688755
+0-10% : value = 0.000659187
+0-10% : stat  = 0.0364541
+0-10% : syst  = 0.000659187
+10-20% : value = 0.000357498
+10-20% : stat  = 0.0445291
+10-20% : syst  = 0.000357498
+20-30% : value = 0.000319665
+20-30% : stat  = 0.050269
+20-30% : syst  = 0.000319665
+30-100% : value = 0.000660985
+30-100% : stat  = 0.0488275
+30-100% : syst  = 0.000660985
+
+==============================
+This is HI_dM_chi2_raw_acoup
+0-100% : value = 0.000482969
+0-100% : stat  = 0.0218766
+0-100% : syst  = 0.000482969
+0-10% : value = 0.000733194
+0-10% : stat  = 0.0364541
+0-10% : syst  = 0.000733194
+10-20% : value = 0.00132291
+10-20% : stat  = 0.0445291
+10-20% : syst  = 0.00132291
+20-30% : value = 0.00115192
+20-30% : stat  = 0.050269
+20-30% : syst  = 0.00115192
+30-100% : value = 0.000383784
+30-100% : stat  = 0.0488275
+30-100% : syst  = 0.000383784
+
+==============================
+This is HI_dM_chi2_raw_acodown
+0-100% : value = 0.000699093
+0-100% : stat  = 0.0218766
+0-100% : syst  = 0.000699093
+0-10% : value = 0.00126205
+0-10% : stat  = 0.0364541
+0-10% : syst  = 0.00126205
+10-20% : value = 0.000711321
+10-20% : stat  = 0.0445291
+10-20% : syst  = 0.000711321
+20-30% : value = 0.000704216
+20-30% : stat  = 0.050269
+20-30% : syst  = 0.000704216
+30-100% : value = 0.00079332
+30-100% : stat  = 0.0488275
+30-100% : syst  = 0.00079332
+
+==============================
+This is HI_dM_chi2_raw_nominal_no_bk
+0-100% : value = 0.00150364
+0-100% : stat  = 0.0218766
+0-100% : syst  = 0.00150364
+0-10% : value = 0.00152131
+0-10% : stat  = 0.0364541
+0-10% : syst  = 0.00152131
+10-20% : value = 0.000659877
+10-20% : stat  = 0.0445291
+10-20% : syst  = 0.000659877
+20-30% : value = 0.00133503
+20-30% : stat  = 0.050269
+20-30% : syst  = 0.00133503
+30-100% : value = 0.00240796
+30-100% : stat  = 0.0488275
+30-100% : syst  = 0.00240796
+
+==============================
+This is HI_dM_chi2_raw_nominal_mass_range
+0-100% : value = 0.00150282
+0-100% : stat  = 0.0218766
+0-100% : syst  = 0.00150282
+0-10% : value = 0.00066969
+0-10% : stat  = 0.0364541
+0-10% : syst  = 0.00066969
+10-20% : value = 0.00136138
+10-20% : stat  = 0.0445291
+10-20% : syst  = 0.00136138
+20-30% : value = 0.00245032
+20-30% : stat  = 0.050269
+20-30% : syst  = 0.00245032
+30-100% : value = 0.0015453
+30-100% : stat  = 0.0488275
+30-100% : syst  = 0.0015453
+
+==============================
+This is HI_dM_chi2_raw_HF_up
+0-100% : value = 0.000467162
+0-100% : stat  = 0.0218766
+0-100% : syst  = 0.000467162
+0-10% : value = 0.00322475
+0-10% : stat  = 0.0364541
+0-10% : syst  = 0.00322475
+10-20% : value = 0.00684339
+10-20% : stat  = 0.0445291
+10-20% : syst  = 0.00684339
+20-30% : value = 0.00956356
+20-30% : stat  = 0.050269
+20-30% : syst  = 0.00956356
+30-100% : value = 0.00361249
+30-100% : stat  = 0.0488275
+30-100% : syst  = 0.00361249
+
+==============================
+This is HI_dM_chi2_raw_HF_down
+0-100% : value = 0.000467162
+0-100% : stat  = 0.0218766
+0-100% : syst  = 0.000467162
+0-10% : value = 0.000637738
+0-10% : stat  = 0.0364541
+0-10% : syst  = 0.000637738
+10-20% : value = 0.000842889
+10-20% : stat  = 0.0445291
+10-20% : syst  = 0.000842889
+20-30% : value = 0.00311406
+20-30% : stat  = 0.050269
+20-30% : syst  = 0.00311406
+30-100% : value = 0.00296743
+30-100% : stat  = 0.0488275
+30-100% : syst  = 0.00296743
+
+==============================
+This is HI_dM_chi2_raw_1D_pT
+0-100% : value = 0.000467162
+0-100% : stat  = 0.0218766
+0-100% : syst  = 0.000467162
+0-10% : value = 0.000662365
+0-10% : stat  = 0.0364541
+0-10% : syst  = 0.000662365
+10-20% : value = 0.000724031
+10-20% : stat  = 0.0445291
+10-20% : syst  = 0.000724031
+20-30% : value = 0.00066639
+20-30% : stat  = 0.050269
+20-30% : syst  = 0.00066639
+30-100% : value = 0.000674191
+30-100% : stat  = 0.0488275
+30-100% : syst  = 0.000674191
+
+==============================
+This is HI_pp_dM_chi2_raw_nominal
+0-100% : value = 0
+0-100% : stat  = 0.0056513
+0-100% : syst  = 0
+0-10% : value = 0
+0-10% : stat  = 0.0056513
+0-10% : syst  = 0
+10-20% : value = 0
+10-20% : stat  = 0.0056513
+10-20% : syst  = 0
+20-30% : value = 0
+20-30% : stat  = 0.0056513
+20-30% : syst  = 0
+30-100% : value = 0
+30-100% : stat  = 0.0056513
+30-100% : syst  = 0
+
+==============================
+This is HI_pp_dM_chi2_raw_tnpU
+0-100% : value = 0.000660681
+0-100% : stat  = 0.0056513
+0-100% : syst  = 0.000660681
+0-10% : value = 0.000660681
+0-10% : stat  = 0.0056513
+0-10% : syst  = 0.000660681
+10-20% : value = 0.000660681
+10-20% : stat  = 0.0056513
+10-20% : syst  = 0.000660681
+20-30% : value = 0.000660681
+20-30% : stat  = 0.0056513
+20-30% : syst  = 0.000660681
+30-100% : value = 0.000660681
+30-100% : stat  = 0.0056513
+30-100% : syst  = 0.000660681
+
+==============================
+This is HI_pp_dM_chi2_raw_tnpD
+0-100% : value = 0.000661522
+0-100% : stat  = 0.0056513
+0-100% : syst  = 0.000661522
+0-10% : value = 0.000661522
+0-10% : stat  = 0.0056513
+0-10% : syst  = 0.000661522
+10-20% : value = 0.000661522
+10-20% : stat  = 0.0056513
+10-20% : syst  = 0.000661522
+20-30% : value = 0.000661522
+20-30% : stat  = 0.0056513
+20-30% : syst  = 0.000661522
+30-100% : value = 0.000661522
+30-100% : stat  = 0.0056513
+30-100% : syst  = 0.000661522
+
+==============================
+This is HI_pp_dM_chi2_raw_acoup
+0-100% : value = 0.000590969
+0-100% : stat  = 0.0056513
+0-100% : syst  = 0.000590969
+0-10% : value = 0.000590969
+0-10% : stat  = 0.0056513
+0-10% : syst  = 0.000590969
+10-20% : value = 0.000590969
+10-20% : stat  = 0.0056513
+10-20% : syst  = 0.000590969
+20-30% : value = 0.000590969
+20-30% : stat  = 0.0056513
+20-30% : syst  = 0.000590969
+30-100% : value = 0.000590969
+30-100% : stat  = 0.0056513
+30-100% : syst  = 0.000590969
+
+==============================
+This is HI_pp_dM_chi2_raw_acodown
+0-100% : value = 0.000523862
+0-100% : stat  = 0.0056513
+0-100% : syst  = 0.000523862
+0-10% : value = 0.000523862
+0-10% : stat  = 0.0056513
+0-10% : syst  = 0.000523862
+10-20% : value = 0.000523862
+10-20% : stat  = 0.0056513
+10-20% : syst  = 0.000523862
+20-30% : value = 0.000523862
+20-30% : stat  = 0.0056513
+20-30% : syst  = 0.000523862
+30-100% : value = 0.000523862
+30-100% : stat  = 0.0056513
+30-100% : syst  = 0.000523862
+
+==============================
+This is HI_pp_dM_chi2_raw_nominal_no_bk
+0-100% : value = 0.0012543
+0-100% : stat  = 0.0056513
+0-100% : syst  = 0.0012543
+0-10% : value = 0.0012543
+0-10% : stat  = 0.0056513
+0-10% : syst  = 0.0012543
+10-20% : value = 0.0012543
+10-20% : stat  = 0.0056513
+10-20% : syst  = 0.0012543
+20-30% : value = 0.0012543
+20-30% : stat  = 0.0056513
+20-30% : syst  = 0.0012543
+30-100% : value = 0.0012543
+30-100% : stat  = 0.0056513
+30-100% : syst  = 0.0012543
+
+==============================
+This is HI_pp_dM_chi2_raw_nominal_mass_range
+0-100% : value = 0.000639714
+0-100% : stat  = 0.0056513
+0-100% : syst  = 0.000639714
+0-10% : value = 0.000639714
+0-10% : stat  = 0.0056513
+0-10% : syst  = 0.000639714
+10-20% : value = 0.000639714
+10-20% : stat  = 0.0056513
+10-20% : syst  = 0.000639714
+20-30% : value = 0.000639714
+20-30% : stat  = 0.0056513
+20-30% : syst  = 0.000639714
+30-100% : value = 0.000639714
+30-100% : stat  = 0.0056513
+30-100% : syst  = 0.000639714
+
+==============================
+This is HI_pp_dM_chi2_raw_HF_up
+0-100% : value = 0.000523862
+0-100% : stat  = 0.0056513
+0-100% : syst  = 0.000523862
+0-10% : value = 0.000523862
+0-10% : stat  = 0.0056513
+0-10% : syst  = 0.000523862
+10-20% : value = 0.000523862
+10-20% : stat  = 0.0056513
+10-20% : syst  = 0.000523862
+20-30% : value = 0.000523862
+20-30% : stat  = 0.0056513
+20-30% : syst  = 0.000523862
+30-100% : value = 0.000523862
+30-100% : stat  = 0.0056513
+30-100% : syst  = 0.000523862
+
+==============================
+This is HI_pp_dM_chi2_raw_HF_down
+0-100% : value = 0.000523862
+0-100% : stat  = 0.0056513
+0-100% : syst  = 0.000523862
+0-10% : value = 0.000523862
+0-10% : stat  = 0.0056513
+0-10% : syst  = 0.000523862
+10-20% : value = 0.000523862
+10-20% : stat  = 0.0056513
+10-20% : syst  = 0.000523862
+20-30% : value = 0.000523862
+20-30% : stat  = 0.0056513
+20-30% : syst  = 0.000523862
+30-100% : value = 0.000523862
+30-100% : stat  = 0.0056513
+30-100% : syst  = 0.000523862
+
+==============================
+This is HI_pp_dM_chi2_raw_1D_pT
+0-100% : value = 0.000804771
+0-100% : stat  = 0.0056513
+0-100% : syst  = 0.000804771
+0-10% : value = 0.000804771
+0-10% : stat  = 0.0056513
+0-10% : syst  = 0.000804771
+10-20% : value = 0.000804771
+10-20% : stat  = 0.0056513
+10-20% : syst  = 0.000804771
+20-30% : value = 0.000804771
+20-30% : stat  = 0.0056513
+20-30% : syst  = 0.000804771
+30-100% : value = 0.000804771
+30-100% : stat  = 0.0056513
+30-100% : syst  = 0.000804771
+
+==============================
+This is HI_sub_pp_dM_chi2_raw_nominal
+0-100% : value = 0
+0-100% : stat  = 0.0225947
+0-100% : syst  = 0
+0-10% : value = 0
+0-10% : stat  = 0.0368895
+0-10% : syst  = 0
+10-20% : value = 0
+10-20% : stat  = 0.0448863
+10-20% : syst  = 0
+20-30% : value = 0
+20-30% : stat  = 0.0505857
+20-30% : syst  = 0
+30-100% : value = 0
+30-100% : stat  = 0.0491535
+30-100% : syst  = 0
+
+==============================
+This is HI_sub_pp_dM_chi2_raw_tnpU
+0-100% : value = 0.000623154
+0-100% : stat  = 0.0225947
+0-100% : syst  = 0.000623154
+0-10% : value = 0.000660255
+0-10% : stat  = 0.0368895
+0-10% : syst  = 0.000660255
+10-20% : value = 0.000707259
+10-20% : stat  = 0.0448863
+10-20% : syst  = 0.000707259
+20-30% : value = 0.000675899
+20-30% : stat  = 0.0505857
+20-30% : syst  = 0.000675899
+30-100% : value = 0.000672533
+30-100% : stat  = 0.0491535
+30-100% : syst  = 0.000672533
+
+==============================
+This is HI_sub_pp_dM_chi2_raw_tnpD
+0-100% : value = 0.000178925
+0-100% : stat  = 0.0225947
+0-100% : syst  = 0.000178925
+0-10% : value = 0.000658719
+0-10% : stat  = 0.0368895
+0-10% : syst  = 0.000658719
+10-20% : value = 0.000695863
+10-20% : stat  = 0.0448863
+10-20% : syst  = 0.000695863
+20-30% : value = 0.000676517
+20-30% : stat  = 0.0505857
+20-30% : syst  = 0.000676517
+30-100% : value = 0.000643157
+30-100% : stat  = 0.0491535
+30-100% : syst  = 0.000643157
+
+==============================
+This is HI_sub_pp_dM_chi2_raw_acoup
+0-100% : value = 0.00046885
+0-100% : stat  = 0.0225947
+0-100% : syst  = 0.00046885
+0-10% : value = 0.000725284
+0-10% : stat  = 0.0368895
+0-10% : syst  = 0.000725284
+10-20% : value = 0.00134217
+10-20% : stat  = 0.0448863
+10-20% : syst  = 0.00134217
+20-30% : value = 0.0011672
+20-30% : stat  = 0.0505857
+20-30% : syst  = 0.0011672
+30-100% : value = 0.000433603
+30-100% : stat  = 0.0491535
+30-100% : syst  = 0.000433603
+
+==============================
+This is HI_sub_pp_dM_chi2_raw_acodown
+0-100% : value = 0.000680809
+0-100% : stat  = 0.0225947
+0-100% : syst  = 0.000680809
+0-10% : value = 0.00120438
+0-10% : stat  = 0.0368895
+0-10% : syst  = 0.00120438
+10-20% : value = 0.00073553
+10-20% : stat  = 0.0448863
+10-20% : syst  = 0.00073553
+20-30% : value = 0.000684606
+20-30% : stat  = 0.0505857
+20-30% : syst  = 0.000684606
+30-100% : value = 0.000760112
+30-100% : stat  = 0.0491535
+30-100% : syst  = 0.000760112
+
+==============================
+This is HI_sub_pp_dM_chi2_raw_nominal_no_bk
+0-100% : value = 0.000682512
+0-100% : stat  = 0.0225947
+0-100% : syst  = 0.000682512
+0-10% : value = 0.000721376
+0-10% : stat  = 0.0368895
+0-10% : syst  = 0.000721376
+10-20% : value = 0.00121339
+10-20% : stat  = 0.0448863
+10-20% : syst  = 0.00121339
+20-30% : value = 0.000664895
+20-30% : stat  = 0.0505857
+20-30% : syst  = 0.000664895
+30-100% : value = 0.00126403
+30-100% : stat  = 0.0491535
+30-100% : syst  = 0.00126403
+
+==============================
+This is HI_sub_pp_dM_chi2_raw_nominal_mass_range
+0-100% : value = 0.000985883
+0-100% : stat  = 0.0225947
+0-100% : syst  = 0.000985883
+0-10% : value = 0.000826391
+0-10% : stat  = 0.0368895
+0-10% : syst  = 0.000826391
+10-20% : value = 0.00192271
+10-20% : stat  = 0.0448863
+10-20% : syst  = 0.00192271
+20-30% : value = 0.00186272
+20-30% : stat  = 0.0505857
+20-30% : syst  = 0.00186272
+30-100% : value = 0.00102123
+30-100% : stat  = 0.0491535
+30-100% : syst  = 0.00102123
+
+==============================
+This is HI_sub_pp_dM_chi2_raw_HF_up
+0-100% : value = 0.00057866
+0-100% : stat  = 0.0225947
+0-100% : syst  = 0.00057866
+0-10% : value = 0.00316159
+0-10% : stat  = 0.0368895
+0-10% : syst  = 0.00316159
+10-20% : value = 0.00690635
+10-20% : stat  = 0.0448863
+10-20% : syst  = 0.00690635
+20-30% : value = 0.00950046
+20-30% : stat  = 0.0505857
+20-30% : syst  = 0.00950046
+30-100% : value = 0.00367401
+30-100% : stat  = 0.0491535
+30-100% : syst  = 0.00367401
+
+==============================
+This is HI_sub_pp_dM_chi2_raw_HF_down
+0-100% : value = 0.00057866
+0-100% : stat  = 0.0225947
+0-100% : syst  = 0.00057866
+0-10% : value = 0.000615912
+0-10% : stat  = 0.0368895
+0-10% : syst  = 0.000615912
+10-20% : value = 0.000815407
+10-20% : stat  = 0.0448863
+10-20% : syst  = 0.000815407
+20-30% : value = 0.00305302
+20-30% : stat  = 0.0505857
+20-30% : syst  = 0.00305302
+30-100% : value = 0.00302867
+30-100% : stat  = 0.0491535
+30-100% : syst  = 0.00302867
+
+==============================
+This is HI_sub_pp_dM_chi2_raw_1D_pT
+0-100% : value = 0.000699675
+0-100% : stat  = 0.0225947
+0-100% : syst  = 0.000699675
+0-10% : value = 0.000746516
+0-10% : stat  = 0.0368895
+0-10% : syst  = 0.000746516
+10-20% : value = 0.00067419
+10-20% : stat  = 0.0448863
+10-20% : syst  = 0.00067419
+20-30% : value = 0.000872998
+20-30% : stat  = 0.0505857
+20-30% : syst  = 0.000872998
+30-100% : value = 0.000931309
+30-100% : stat  = 0.0491535
+30-100% : syst  = 0.000931309
+
+==============================
+This is HI_dWidth_chi2_raw_nominal
+0-100% : value = 0
+0-100% : stat  = 0.0382142
+0-100% : syst  = 0
+0-10% : value = 0
+0-10% : stat  = 0.0620275
+0-10% : syst  = 0
+10-20% : value = 0
+10-20% : stat  = 0.074312
+10-20% : syst  = 0
+20-30% : value = 0
+20-30% : stat  = 0.0881375
+20-30% : syst  = 0
+30-100% : value = 0
+30-100% : stat  = 0.0842957
+30-100% : syst  = 0
+
+==============================
+This is HI_dWidth_chi2_raw_tnpU
+0-100% : value = 0.00124899
+0-100% : stat  = 0.0382142
+0-100% : syst  = 0.00124899
+0-10% : value = 0.00171396
+0-10% : stat  = 0.0620275
+0-10% : syst  = 0.00171396
+10-20% : value = 0.00306781
+10-20% : stat  = 0.074312
+10-20% : syst  = 0.00306781
+20-30% : value = 0.00227489
+20-30% : stat  = 0.0881375
+20-30% : syst  = 0.00227489
+30-100% : value = 0.00223341
+30-100% : stat  = 0.0842957
+30-100% : syst  = 0.00223341
+
+==============================
+This is HI_dWidth_chi2_raw_tnpD
+0-100% : value = 0.00123976
+0-100% : stat  = 0.0382142
+0-100% : syst  = 0.00123976
+0-10% : value = 0.000653582
+0-10% : stat  = 0.0620275
+0-10% : syst  = 0.000653582
+10-20% : value = 0.000649172
+10-20% : stat  = 0.074312
+10-20% : syst  = 0.000649172
+20-30% : value = 0.000632628
+20-30% : stat  = 0.0881375
+20-30% : syst  = 0.000632628
+30-100% : value = 0.000772958
+30-100% : stat  = 0.0842957
+30-100% : syst  = 0.000772958
+
+==============================
+This is HI_dWidth_chi2_raw_acoup
+0-100% : value = 0.000626743
+0-100% : stat  = 0.0382142
+0-100% : syst  = 0.000626743
+0-10% : value = 0.00218688
+0-10% : stat  = 0.0620275
+0-10% : syst  = 0.00218688
+10-20% : value = 0.00121814
+10-20% : stat  = 0.074312
+10-20% : syst  = 0.00121814
+20-30% : value = 0.00521911
+20-30% : stat  = 0.0881375
+20-30% : syst  = 0.00521911
+30-100% : value = 0.000596139
+30-100% : stat  = 0.0842957
+30-100% : syst  = 0.000596139
+
+==============================
+This is HI_dWidth_chi2_raw_acodown
+0-100% : value = 0.00569339
+0-100% : stat  = 0.0382142
+0-100% : syst  = 0.00569339
+0-10% : value = 0.00148353
+0-10% : stat  = 0.0620275
+0-10% : syst  = 0.00148353
+10-20% : value = 0.00216147
+10-20% : stat  = 0.074312
+10-20% : syst  = 0.00216147
+20-30% : value = 0.0149914
+20-30% : stat  = 0.0881375
+20-30% : syst  = 0.0149914
+30-100% : value = 0.00725067
+30-100% : stat  = 0.0842957
+30-100% : syst  = 0.00725067
+
+==============================
+This is HI_dWidth_chi2_raw_nominal_no_bk
+0-100% : value = 0.0232441
+0-100% : stat  = 0.0382142
+0-100% : syst  = 0.0232441
+0-10% : value = 0.0216464
+0-10% : stat  = 0.0620275
+0-10% : syst  = 0.0216464
+10-20% : value = 0.0225813
+10-20% : stat  = 0.074312
+10-20% : syst  = 0.0225813
+20-30% : value = 0.0224473
+20-30% : stat  = 0.0881375
+20-30% : syst  = 0.0224473
+30-100% : value = 0.0236547
+30-100% : stat  = 0.0842957
+30-100% : syst  = 0.0236547
+
+==============================
+This is HI_dWidth_chi2_raw_nominal_mass_range
+0-100% : value = 0.0160631
+0-100% : stat  = 0.0382142
+0-100% : syst  = 0.0160631
+0-10% : value = 0.00673753
+0-10% : stat  = 0.0620275
+0-10% : syst  = 0.00673753
+10-20% : value = 0.00670088
+10-20% : stat  = 0.074312
+10-20% : syst  = 0.00670088
+20-30% : value = 0.0252308
+20-30% : stat  = 0.0881375
+20-30% : syst  = 0.0252308
+30-100% : value = 0.0212363
+30-100% : stat  = 0.0842957
+30-100% : syst  = 0.0212363
+
+==============================
+This is HI_dWidth_chi2_raw_HF_up
+0-100% : value = 0.000551541
+0-100% : stat  = 0.0382142
+0-100% : syst  = 0.000551541
+0-10% : value = 0.000659555
+0-10% : stat  = 0.0620275
+0-10% : syst  = 0.000659555
+10-20% : value = 0.0107602
+10-20% : stat  = 0.074312
+10-20% : syst  = 0.0107602
+20-30% : value = 0.0120553
+20-30% : stat  = 0.0881375
+20-30% : syst  = 0.0120553
+30-100% : value = 0.00276422
+30-100% : stat  = 0.0842957
+30-100% : syst  = 0.00276422
+
+==============================
+This is HI_dWidth_chi2_raw_HF_down
+0-100% : value = 0.000551541
+0-100% : stat  = 0.0382142
+0-100% : syst  = 0.000551541
+0-10% : value = 0.000613378
+0-10% : stat  = 0.0620275
+0-10% : syst  = 0.000613378
+10-20% : value = 0.00104061
+10-20% : stat  = 0.074312
+10-20% : syst  = 0.00104061
+20-30% : value = 0.00464345
+20-30% : stat  = 0.0881375
+20-30% : syst  = 0.00464345
+30-100% : value = 0.00153707
+30-100% : stat  = 0.0842957
+30-100% : syst  = 0.00153707
+
+==============================
+This is HI_dWidth_chi2_raw_1D_pT
+0-100% : value = 0.000551541
+0-100% : stat  = 0.0382142
+0-100% : syst  = 0.000551541
+0-10% : value = 0.000777322
+0-10% : stat  = 0.0620275
+0-10% : syst  = 0.000777322
+10-20% : value = 0.00150569
+10-20% : stat  = 0.074312
+10-20% : syst  = 0.00150569
+20-30% : value = 0.00168656
+20-30% : stat  = 0.0881375
+20-30% : syst  = 0.00168656
+30-100% : value = 0.000946496
+30-100% : stat  = 0.0842957
+30-100% : syst  = 0.000946496
+
+==============================
+This is HI_pp_dWidth_chi2_raw_nominal
+0-100% : value = 0
+0-100% : stat  = 0.0094782
+0-100% : syst  = 0
+0-10% : value = 0
+0-10% : stat  = 0.0094782
+0-10% : syst  = 0
+10-20% : value = 0
+10-20% : stat  = 0.0094782
+10-20% : syst  = 0
+20-30% : value = 0
+20-30% : stat  = 0.0094782
+20-30% : syst  = 0
+30-100% : value = 0
+30-100% : stat  = 0.0094782
+30-100% : syst  = 0
+
+==============================
+This is HI_pp_dWidth_chi2_raw_tnpU
+0-100% : value = 0.000872326
+0-100% : stat  = 0.0094782
+0-100% : syst  = 0.000872326
+0-10% : value = 0.000872326
+0-10% : stat  = 0.0094782
+0-10% : syst  = 0.000872326
+10-20% : value = 0.000872326
+10-20% : stat  = 0.0094782
+10-20% : syst  = 0.000872326
+20-30% : value = 0.000872326
+20-30% : stat  = 0.0094782
+20-30% : syst  = 0.000872326
+30-100% : value = 0.000872326
+30-100% : stat  = 0.0094782
+30-100% : syst  = 0.000872326
+
+==============================
+This is HI_pp_dWidth_chi2_raw_tnpD
+0-100% : value = 0.00122018
+0-100% : stat  = 0.0094782
+0-100% : syst  = 0.00122018
+0-10% : value = 0.00122018
+0-10% : stat  = 0.0094782
+0-10% : syst  = 0.00122018
+10-20% : value = 0.00122018
+10-20% : stat  = 0.0094782
+10-20% : syst  = 0.00122018
+20-30% : value = 0.00122018
+20-30% : stat  = 0.0094782
+20-30% : syst  = 0.00122018
+30-100% : value = 0.00122018
+30-100% : stat  = 0.0094782
+30-100% : syst  = 0.00122018
+
+==============================
+This is HI_pp_dWidth_chi2_raw_acoup
+0-100% : value = 0.000295522
+0-100% : stat  = 0.0094782
+0-100% : syst  = 0.000295522
+0-10% : value = 0.000295522
+0-10% : stat  = 0.0094782
+0-10% : syst  = 0.000295522
+10-20% : value = 0.000295522
+10-20% : stat  = 0.0094782
+10-20% : syst  = 0.000295522
+20-30% : value = 0.000295522
+20-30% : stat  = 0.0094782
+20-30% : syst  = 0.000295522
+30-100% : value = 0.000295522
+30-100% : stat  = 0.0094782
+30-100% : syst  = 0.000295522
+
+==============================
+This is HI_pp_dWidth_chi2_raw_acodown
+0-100% : value = 0.000413419
+0-100% : stat  = 0.0094782
+0-100% : syst  = 0.000413419
+0-10% : value = 0.000413419
+0-10% : stat  = 0.0094782
+0-10% : syst  = 0.000413419
+10-20% : value = 0.000413419
+10-20% : stat  = 0.0094782
+10-20% : syst  = 0.000413419
+20-30% : value = 0.000413419
+20-30% : stat  = 0.0094782
+20-30% : syst  = 0.000413419
+30-100% : value = 0.000413419
+30-100% : stat  = 0.0094782
+30-100% : syst  = 0.000413419
+
+==============================
+This is HI_pp_dWidth_chi2_raw_nominal_no_bk
+0-100% : value = 0.0240343
+0-100% : stat  = 0.0094782
+0-100% : syst  = 0.0240343
+0-10% : value = 0.0240343
+0-10% : stat  = 0.0094782
+0-10% : syst  = 0.0240343
+10-20% : value = 0.0240343
+10-20% : stat  = 0.0094782
+10-20% : syst  = 0.0240343
+20-30% : value = 0.0240343
+20-30% : stat  = 0.0094782
+20-30% : syst  = 0.0240343
+30-100% : value = 0.0240343
+30-100% : stat  = 0.0094782
+30-100% : syst  = 0.0240343
+
+==============================
+This is HI_pp_dWidth_chi2_raw_nominal_mass_range
+0-100% : value = 0.000658083
+0-100% : stat  = 0.0094782
+0-100% : syst  = 0.000658083
+0-10% : value = 0.000658083
+0-10% : stat  = 0.0094782
+0-10% : syst  = 0.000658083
+10-20% : value = 0.000658083
+10-20% : stat  = 0.0094782
+10-20% : syst  = 0.000658083
+20-30% : value = 0.000658083
+20-30% : stat  = 0.0094782
+20-30% : syst  = 0.000658083
+30-100% : value = 0.000658083
+30-100% : stat  = 0.0094782
+30-100% : syst  = 0.000658083
+
+==============================
+This is HI_pp_dWidth_chi2_raw_HF_up
+0-100% : value = 0.000413419
+0-100% : stat  = 0.0094782
+0-100% : syst  = 0.000413419
+0-10% : value = 0.000413419
+0-10% : stat  = 0.0094782
+0-10% : syst  = 0.000413419
+10-20% : value = 0.000413419
+10-20% : stat  = 0.0094782
+10-20% : syst  = 0.000413419
+20-30% : value = 0.000413419
+20-30% : stat  = 0.0094782
+20-30% : syst  = 0.000413419
+30-100% : value = 0.000413419
+30-100% : stat  = 0.0094782
+30-100% : syst  = 0.000413419
+
+==============================
+This is HI_pp_dWidth_chi2_raw_HF_down
+0-100% : value = 0.000413419
+0-100% : stat  = 0.0094782
+0-100% : syst  = 0.000413419
+0-10% : value = 0.000413419
+0-10% : stat  = 0.0094782
+0-10% : syst  = 0.000413419
+10-20% : value = 0.000413419
+10-20% : stat  = 0.0094782
+10-20% : syst  = 0.000413419
+20-30% : value = 0.000413419
+20-30% : stat  = 0.0094782
+20-30% : syst  = 0.000413419
+30-100% : value = 0.000413419
+30-100% : stat  = 0.0094782
+30-100% : syst  = 0.000413419
+
+==============================
+This is HI_pp_dWidth_chi2_raw_1D_pT
+0-100% : value = 0.00292152
+0-100% : stat  = 0.0094782
+0-100% : syst  = 0.00292152
+0-10% : value = 0.00292152
+0-10% : stat  = 0.0094782
+0-10% : syst  = 0.00292152
+10-20% : value = 0.00292152
+10-20% : stat  = 0.0094782
+10-20% : syst  = 0.00292152
+20-30% : value = 0.00292152
+20-30% : stat  = 0.0094782
+20-30% : syst  = 0.00292152
+30-100% : value = 0.00292152
+30-100% : stat  = 0.0094782
+30-100% : syst  = 0.00292152
+
+==============================
+This is HI_sub_pp_dWidth_chi2_raw_nominal
+0-100% : value = 0
+0-100% : stat  = 0.0393721
+0-100% : syst  = 0
+0-10% : value = 0
+0-10% : stat  = 0.0627475
+0-10% : syst  = 0
+10-20% : value = 0
+10-20% : stat  = 0.074914
+10-20% : syst  = 0
+20-30% : value = 0
+20-30% : stat  = 0.0886456
+20-30% : syst  = 0
+30-100% : value = 0
+30-100% : stat  = 0.0848268
+30-100% : syst  = 0
+
+==============================
+This is HI_sub_pp_dWidth_chi2_raw_tnpU
+0-100% : value = 0.000462574
+0-100% : stat  = 0.0393721
+0-100% : syst  = 0.000462574
+0-10% : value = 0.000843418
+0-10% : stat  = 0.0627475
+0-10% : syst  = 0.000843418
+10-20% : value = 0.00219743
+10-20% : stat  = 0.074914
+10-20% : syst  = 0.00219743
+20-30% : value = 0.00140585
+20-30% : stat  = 0.0886456
+20-30% : syst  = 0.00140585
+30-100% : value = 0.00136417
+30-100% : stat  = 0.0848268
+30-100% : syst  = 0.00136417
+
+==============================
+This is HI_sub_pp_dWidth_chi2_raw_tnpD
+0-100% : value = 0.000657331
+0-100% : stat  = 0.0393721
+0-100% : syst  = 0.000657331
+0-10% : value = 0.000580299
+0-10% : stat  = 0.0627475
+0-10% : syst  = 0.000580299
+10-20% : value = 0.00116029
+10-20% : stat  = 0.074914
+10-20% : syst  = 0.00116029
+20-30% : value = 0.00114476
+20-30% : stat  = 0.0886456
+20-30% : syst  = 0.00114476
+30-100% : value = 0.000496743
+30-100% : stat  = 0.0848268
+30-100% : syst  = 0.000496743
+
+==============================
+This is HI_sub_pp_dWidth_chi2_raw_acoup
+0-100% : value = 0.000639719
+0-100% : stat  = 0.0393721
+0-100% : syst  = 0.000639719
+0-10% : value = 0.00214879
+0-10% : stat  = 0.0627475
+0-10% : syst  = 0.00214879
+10-20% : value = 0.00125136
+10-20% : stat  = 0.074914
+10-20% : syst  = 0.00125136
+20-30% : value = 0.00518125
+20-30% : stat  = 0.0886456
+20-30% : syst  = 0.00518125
+30-100% : value = 0.000578222
+30-100% : stat  = 0.0848268
+30-100% : syst  = 0.000578222
+
+==============================
+This is HI_sub_pp_dWidth_chi2_raw_acodown
+0-100% : value = 0.0056123
+0-100% : stat  = 0.0393721
+0-100% : syst  = 0.0056123
+0-10% : value = 0.00140606
+0-10% : stat  = 0.0627475
+0-10% : syst  = 0.00140606
+10-20% : value = 0.00208151
+10-20% : stat  = 0.074914
+10-20% : syst  = 0.00208151
+20-30% : value = 0.0149104
+20-30% : stat  = 0.0886456
+20-30% : syst  = 0.0149104
+30-100% : value = 0.00716959
+30-100% : stat  = 0.0848268
+30-100% : syst  = 0.00716959
+
+==============================
+This is HI_sub_pp_dWidth_chi2_raw_nominal_no_bk
+0-100% : value = 0.000821119
+0-100% : stat  = 0.0393721
+0-100% : syst  = 0.000821119
+0-10% : value = 0.00238932
+0-10% : stat  = 0.0627475
+0-10% : syst  = 0.00238932
+10-20% : value = 0.00150606
+10-20% : stat  = 0.074914
+10-20% : syst  = 0.00150606
+20-30% : value = 0.00158748
+20-30% : stat  = 0.0886456
+20-30% : syst  = 0.00158748
+30-100% : value = 0.0007363
+30-100% : stat  = 0.0848268
+30-100% : syst  = 0.0007363
+
+==============================
+This is HI_sub_pp_dWidth_chi2_raw_nominal_mass_range
+0-100% : value = 0.0162229
+0-100% : stat  = 0.0393721
+0-100% : syst  = 0.0162229
+0-10% : value = 0.00689755
+0-10% : stat  = 0.0627475
+0-10% : syst  = 0.00689755
+10-20% : value = 0.00654239
+10-20% : stat  = 0.074914
+10-20% : syst  = 0.00654239
+20-30% : value = 0.0253907
+20-30% : stat  = 0.0886456
+20-30% : syst  = 0.0253907
+30-100% : value = 0.0213962
+30-100% : stat  = 0.0848268
+30-100% : syst  = 0.0213962
+
+==============================
+This is HI_sub_pp_dWidth_chi2_raw_HF_up
+0-100% : value = 0.000445018
+0-100% : stat  = 0.0393721
+0-100% : syst  = 0.000445018
+0-10% : value = 0.000662491
+0-10% : stat  = 0.0627475
+0-10% : syst  = 0.000662491
+10-20% : value = 0.0108412
+10-20% : stat  = 0.074914
+10-20% : syst  = 0.0108412
+20-30% : value = 0.0119743
+20-30% : stat  = 0.0886456
+20-30% : syst  = 0.0119743
+30-100% : value = 0.00268645
+30-100% : stat  = 0.0848268
+30-100% : syst  = 0.00268645
+
+==============================
+This is HI_sub_pp_dWidth_chi2_raw_HF_down
+0-100% : value = 0.000445018
+0-100% : stat  = 0.0393721
+0-100% : syst  = 0.000445018
+0-10% : value = 0.000614789
+0-10% : stat  = 0.0627475
+0-10% : syst  = 0.000614789
+10-20% : value = 0.00110309
+10-20% : stat  = 0.074914
+10-20% : syst  = 0.00110309
+20-30% : value = 0.00472353
+20-30% : stat  = 0.0886456
+20-30% : syst  = 0.00472353
+30-100% : value = 0.00146609
+30-100% : stat  = 0.0848268
+30-100% : syst  = 0.00146609
+
+==============================
+This is HI_sub_pp_dWidth_chi2_raw_1D_pT
+0-100% : value = 0.00310162
+0-100% : stat  = 0.0393721
+0-100% : syst  = 0.00310162
+0-10% : value = 0.00369109
+0-10% : stat  = 0.0627475
+0-10% : syst  = 0.00369109
+10-20% : value = 0.00441862
+10-20% : stat  = 0.074914
+10-20% : syst  = 0.00441862
+20-30% : value = 0.00460641
+20-30% : stat  = 0.0886456
+20-30% : syst  = 0.00460641
+30-100% : value = 0.00385827
+30-100% : stat  = 0.0848268
+30-100% : syst  = 0.00385827
+

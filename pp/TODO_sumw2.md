@@ -8,23 +8,32 @@ BEFORE the first `new TH...` call.
 
 ## Files to patch during migration
 
-- [ ] **`ppmc.C` → `pp/signal_mc.C`** (or whatever it gets renamed to)
+- [x] **`ppmc.C` → `pp/signal_mc.C`** (migrated 2026-05-24)
   - 11 `new TH1D` calls (mass and phi histograms)
   - Fills with `FA_pTweight_2D` / `FA_pTweight_1D` (pT reweighting weights, ~1)
   - Bug impact: small error bias in central bins, ~10% in tail bins.
+  - `TH1::SetDefaultSumw2()` is the first statement in `void signal_mc()`.
 
-- [ ] **`SkimNew.C` runner + `skimdata.C` → `pp/data_skim.C`**
+- [x] **`SkimNew.C` runner + `skimdata.C` → `pp/data_skim.C`** (migrated 2026-05-24)
   - 26 `new TH1D` calls
   - Fills with `1/efficiency` (can reach 1.5–3 in low-efficiency bins)
   - Bug impact: errors substantially wrong in low-efficiency regions.
+  - `TH1::SetDefaultSumw2()` is the first statement in `void data_skim()`.
 
-- [ ] **`pTreweight.C` → `pp/reweight_1d.C`** (or similar)
+- [x] **`pTreweight.C` → `pp/reweight_1d.C`** (migrated 2026-05-24)
   - 1 `new TH`
-  - Currently no weighted fills → no current bug, but add defensively.
+  - Currently no weighted fills → no current bug, but added defensively.
 
-- [ ] **`pTreweight_mc.C` → `pp/reweight_1d_mc.C`**
+- [x] **`pTreweight_mc.C` → `pp/reweight_1d_mc.C`** (migrated 2026-05-24)
   - 1 `new TH`
   - Same — defensive add.
+
+- [x] **`pTreweight_2D.C` → `pp/reweight_2d.C`** (migrated 2026-05-24)
+  - No `new TH1` (only Clone + Divide); SetDefaultSumw2 is a no-op here
+    but kept for consistency across all four reweight scripts.
+
+- [x] **`pTreweight_2D_mc.C` → `pp/reweight_2d_mc.C`** (migrated 2026-05-24)
+  - Same as the 2D-data version.
 
 ## Verification
 

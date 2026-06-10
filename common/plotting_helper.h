@@ -31,6 +31,7 @@
 #include "TLatex.h"
 #include "TStyle.h"
 #include "TPad.h"
+#include "TSystem.h"
 #include "TString.h"
 #include "Rtypes.h"
 
@@ -48,8 +49,14 @@ public:
   void areanormalize(TH1 *h_1);
   void areanormalize_TH1(TH1 *h_1);
   void luminormalize(TH1D *h_1, int opt, double weight);
+  // Stacked data-vs-MC composite plot for one centrality / pT bin (index `x`).
+  // Writes `composite_<x>.pdf` into `out_dir` (auto-mkdir'd). Caller picks
+  // the dir per systematic variant — usually
+  //   PBPB_PLOTS_DIR + "composite/<variant>/"
+  // See pbpb/normalize.C for the canonical mapping from `opt` to variant name.
   void compositeplot(TH1D *h_1, TH1D *h_2, TH1D *h_3,
-                     TH1D *h_4, TH1D *h_5, TH1D *h_6, int x, int opt);
+                     TH1D *h_4, TH1D *h_5, TH1D *h_6,
+                     int x, const TString &out_dir);
   void savehistogram(TH1D *h_1, TH1D *h_2, TH1D *h_3, int x, TFile *f1);
   void fixnegativebin(TH1D *h_1);
 
@@ -99,7 +106,7 @@ inline void plotting_helper::luminormalize(TH1D *h_1, int opt, double weight)
 
 inline void plotting_helper::compositeplot(TH1D *h_1, TH1D *h_2, TH1D *h_3,
                                            TH1D *h_4, TH1D *h_5, TH1D *h_6,
-                                           int x, int opt)
+                                           int x, const TString &out_dir)
 {
   gStyle->SetPadTickX(1);
   gStyle->SetPadTickY(1);
@@ -170,16 +177,13 @@ inline void plotting_helper::compositeplot(TH1D *h_1, TH1D *h_2, TH1D *h_3,
 
   CMS_lumi(c1, 13, 10);
 
-  // FA-only save paths. `opt` selects the systematic variant.
-  // (Was previously gated on `!isEta`; isEta branch was dead.)
-  if (opt == 1) c1->SaveAs(Form("./newcomposite/FA/nominal/composite_%i.png",   x));
-  if (opt == 2) c1->SaveAs(Form("./newcomposite/FA/tnpU/composite_%i.pdf",      x));
-  if (opt == 3) c1->SaveAs(Form("./newcomposite/FA/tnpD/composite_%i.pdf",      x));
-  if (opt == 4) c1->SaveAs(Form("./newcomposite/FA/acoup/composite_%i.pdf",     x));
-  if (opt == 5) c1->SaveAs(Form("./newcomposite/FA/acodown/composite_%i.pdf",   x));
-  if (opt == 6) c1->SaveAs(Form("./newcomposite/FA/massrange/composite_%i.pdf", x));
-  if (opt == 7) c1->SaveAs(Form("./newcomposite/FA/HFup/composite_%i.pdf",      x));
-  if (opt == 8) c1->SaveAs(Form("./newcomposite/FA/HFdown/composite_%i.pdf",    x));
+  // Auto-create the variant subdir and write a single .pdf (consistent
+  // extension — the original mixed nominal.png with the others' .pdf).
+  if (out_dir.Length() > 0) {
+    gSystem->mkdir(out_dir, kTRUE);
+    c1->SaveAs(out_dir + Form("composite_%i.pdf", x));
+  }
+  delete c1;
 }
 
 inline void plotting_helper::savehistogram(TH1D *h_1, TH1D *h_2, TH1D *h_3, int x, TFile *f1)

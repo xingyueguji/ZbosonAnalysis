@@ -5,12 +5,12 @@
 // Function renamed run_ratio_zoomed_in_pp -> run_pp.
 //
 // Loops over the 8 pp systematic variants (single inclusive sample, no
-// centrality split), reads (Delta-m, Delta-sigma) search bounds from
-// pp_18/zoomin/version_X/, and writes a 42x42 ratio grid per variant into
-// the output dir.
+// centrality split), reads (Delta-m, Delta-sigma) search bounds from stage
+// 12's zoomin output (PP_CHI2_DIR + "zoomin/version_X/"), and writes a 42x42
+// ratio grid per variant into the output dir.
 //
 // Same path-handling and helper-extraction as run_pbpb.C (see that file's
-// header for details).
+// header for the rationale on reading from PP_CHI2_DIR).
 //
 // The 8-element `variation` list matches the historical bwgaus names and
 // maps to the canonical pp systematic list in config/pipeline.conf as:
@@ -30,6 +30,7 @@
 // =============================================================================
 
 #include "make_ratio.C"
+#include "../pp/paths.h"
 
 #include <TSystem.h>
 #include <TString.h>
@@ -41,20 +42,9 @@ void run_pp(int version = 2)
         "nominal_no_bk_sub", "nominal_range", "1D_pT"
     };
 
-    TString prefix;
-    TString readfile;
-    if (version == 0) {
-        prefix   = TString("/Users/zhenghuang/Zanalysis/output/ratios/zoomin_pp/version_0/");
-        readfile = TString("/Users/zhenghuang/pp_18/zoomin/version_0/");
-    }
-    else if (version == 1) {
-        prefix   = TString("/Users/zhenghuang/Zanalysis/output/ratios/zoomin_pp/version_1/");
-        readfile = TString("/Users/zhenghuang/pp_18/zoomin/version_1/");
-    }
-    else {
-        prefix   = TString("/Users/zhenghuang/Zanalysis/output/ratios/zoomin_pp/version_2/");
-        readfile = TString("/Users/zhenghuang/pp_18/zoomin/version_2/");
-    }
+    const TString version_dir = Form("version_%d/", version);
+    const TString prefix   = TString("/Users/zhenghuang/Zanalysis/output/ratios/zoomin_pp/") + version_dir;
+    const TString readfile = PP_CHI2_DIR + "zoomin/" + version_dir;
 
     gSystem->mkdir(prefix, kTRUE);
 
