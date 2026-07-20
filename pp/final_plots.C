@@ -272,7 +272,7 @@ SubsetPlotOut DrawSubsetPlot_PbPbPlusPP(
     bool useX,         // true: X (mass); false: Y (width)
     double yMin, double yMax,
     double halfWidth = 0.35,
-    double magicScale = 1.515,
+    double magicScale = std::sqrt(2.3),
     double addOffset = 0.0 // use 91.1876 for mass, 2.4955 for width if you want absolute values
 )
 {
@@ -548,11 +548,11 @@ void get_final_plots()
         GetXYErrorsFromEllipse(PbPb_sub_pp_stat[i], xc_s, yc_s, sx_s, sy_s);
         GetXYErrorsFromEllipse(PbPb_sub_pp_syst[i], xc_sy, yc_sy, sx_sy, sy_sy);
 
-        // Add this magical number for both stat and syst error
-        sx_s = sx_s / 1.515;
-        sy_s = sy_s / 1.515;
-        sx_sy = sx_sy / 1.515;
-        sy_sy = sy_sy / 1.515;
+        // Δχ²=2.30 (68% 2-d.o.f.) contour → 1σ marginal, for both stat and syst error
+        sx_s = sx_s / std::sqrt(2.3);
+        sy_s = sy_s / std::sqrt(2.3);
+        sx_sy = sx_sy / std::sqrt(2.3);
+        sy_sy = sy_sy / std::sqrt(2.3);
 
         // Positions along x = bin index 1..n_cent
         binX[i] = i + 1;
@@ -779,11 +779,11 @@ void get_final_plots()
         GetXYErrorsFromEllipse(e_stat, xc_s, yc_s, sx_s, sy_s);
         GetXYErrorsFromEllipse(e_syst, xc_sy, yc_sy, sx_sy, sy_sy);
 
-        // Add this magical number for both stat and syst error
-        sx_s = sx_s / 1.515;
-        sy_s = sy_s / 1.515;
-        sx_sy = sx_sy / 1.515;
-        sy_sy = sy_sy / 1.515;
+        // Δχ²=2.30 (68% 2-d.o.f.) contour → 1σ marginal, for both stat and syst error
+        sx_s = sx_s / std::sqrt(2.3);
+        sy_s = sy_s / std::sqrt(2.3);
+        sx_sy = sx_sy / std::sqrt(2.3);
+        sy_sy = sy_sy / std::sqrt(2.3);
 
         xval2[i] = xc_s + 91.1876;
         yval2[i] = yc_s + 2.4955;
@@ -914,14 +914,14 @@ void get_final_plots()
         idx_pbpb_first5_pp, lab_pbpb_first5_pp,
         PbPb_stat, PbPb_syst, ppStat, ppSyst,
         true, 89.5, 92.5,
-        0.35, 1.515, mass0);
+        0.35, std::sqrt(2.3), mass0);
 
     auto dM_pbpbpp_65 = DrawSubsetPlot_PbPbPlusPP(
         "c_dM_pbpbpp_65", "PbPb 6.5 scheme + pp (last)", "#DeltaM",
         idx_pbpb_65_pp, lab_pbpb_65_pp,
         PbPb_stat, PbPb_syst, ppStat, ppSyst,
         true, 89.5, 92.5,
-        0.35, 1.515, mass0);
+        0.35, std::sqrt(2.3), mass0);
 
     // dGamma (absolute)
     auto dW_pbpbpp_first5 = DrawSubsetPlot_PbPbPlusPP(
@@ -929,14 +929,14 @@ void get_final_plots()
         idx_pbpb_first5_pp, lab_pbpb_first5_pp,
         PbPb_stat, PbPb_syst, ppStat, ppSyst,
         false, 0.5, 5.5,
-        0.35, 1.515, width0);
+        0.35, std::sqrt(2.3), width0);
 
     auto dW_pbpbpp_65 = DrawSubsetPlot_PbPbPlusPP(
         "c_dW_pbpbpp_65", "PbPb 6.5 scheme + pp (last)", "#Delta#Gamma",
         idx_pbpb_65_pp, lab_pbpb_65_pp,
         PbPb_stat, PbPb_syst, ppStat, ppSyst,
         false, 0.5, 5.5,
-        0.35, 1.515, width0);
+        0.35, std::sqrt(2.3), width0);
 
     AnnotatePoints_ValStatSyst(cX, gX, boxesX, frameX, 0.0, 0.02, 0.017);
     AnnotatePoints_ValStatSyst(cY, gY, boxesY, frameY, 0.0, 0.02, 0.017);

@@ -38,7 +38,6 @@ public:
 	// bool SetupCut();
 	void Plot_and_Pull(TH1D *hist, TH1D *hist2, TCanvas *c1, TPad *p1, TPad *p2);
 	void Plot_and_Pull_gen(TH1D *hist, TH1D *hist2, TCanvas *c1, TPad *p1, TPad *p2);
-	RooFormulaVar *CreateRatio(const RooAbsPdf *pdf1, const RooAbsPdf *pdf2, RooRealVar *x);
 	Float_t Calc_Z_gen(int indx);
 	void CentBinSearching(int *arr, int hiBin);
 	Int_t GetPhiBin(double phi, const int number_phi_bins);
@@ -748,18 +747,6 @@ double MC_18::getEfficiency(TEfficiency *e, double y, double pt)
 		return 1;
 	}
 }
-RooFormulaVar *MC_18::CreateRatio(const RooAbsPdf *pdf1, const RooAbsPdf *pdf2, RooRealVar *x)
-{
-	// Ensure pdf1 and pdf2 share the same variable x
-	RooArgList pdfs;
-	pdfs.add(*pdf1);
-	pdfs.add(*pdf2);
-
-	// Create the ratio formula
-	RooFormulaVar *ratio = new RooFormulaVar("ratio", "Ratio PDF", "@0/@1", pdfs);
-	return ratio;
-}
-
 Int_t MC_18::GetPhiBin(double phi, const int number_phi_bins)
 {
 	// wrap phi into [-pi, pi]

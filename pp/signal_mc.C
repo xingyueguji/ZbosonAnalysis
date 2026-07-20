@@ -251,10 +251,19 @@ void signal_mc()
          FA_nominal_phi_plus_without_pT_reweight[phibin]   ->Fill(ZMass, 1.0);
 
          // m_gen − m_reco: candidates without a gen match (whichGen < 0) skip.
+         // The gen mass is rebuilt from the two gen daughter muons (post-FSR),
+         // matching the PbPb definition (MC_18::Calc_Z_gen). Gen_QQ_4mom itself
+         // is the pre-FSR resonance — using it would fold FSR into the tail.
          const Int_t genidx = s->Reco_QQ_whichGen[znum];
-         if (genidx >= 0 && genidx < s->Gen_QQ_4mom->GetEntriesFast()) {
-            TLorentzVector *gen_Z = (TLorentzVector *)s->Gen_QQ_4mom->At(genidx);
-            FA_gen_minus_reco->Fill(gen_Z->M() - ZMass, FA_pTweight_2D);
+         if (genidx >= 0 && genidx < s->Gen_QQ_size) {
+            const Int_t genmupl = s->Gen_QQ_mupl_idx[genidx];
+            const Int_t genmumi = s->Gen_QQ_mumi_idx[genidx];
+            const Int_t ngenmu  = s->Gen_mu_4mom->GetEntriesFast();
+            if (genmupl >= 0 && genmupl < ngenmu && genmumi >= 0 && genmumi < ngenmu) {
+               TLorentzVector *gen_mupl = (TLorentzVector *)s->Gen_mu_4mom->At(genmupl);
+               TLorentzVector *gen_mumi = (TLorentzVector *)s->Gen_mu_4mom->At(genmumi);
+               FA_gen_minus_reco->Fill((*gen_mupl + *gen_mumi).M() - ZMass, FA_pTweight_2D);
+            }
          }
       }  // dimuon loop
    }  // tree loop

@@ -54,7 +54,7 @@
 
 void cosmetic(TGraphErrors *g1, TGraphErrors *g2, TGraphErrors *g3, TGraphErrors *g4, TGraphErrors *g5, TGraphErrors *g6, TGraphErrors *g7, TGraphErrors *g8, TGraphErrors *g9, TGraphErrors *g10, bool isdM, bool isdiff = false)
 {
-    const double scale = 1.515; // reduce error by this factor
+    const double scale = sqrt(2.30); // Δχ²=2.30 (68% 2-d.o.f.) contour → 1σ marginal
 
     auto reduceErrors = [&](TGraphErrors *g)
     {
@@ -877,7 +877,7 @@ void plotSystematicUncertainty(TCanvas *c1, TGraphErrors *nominal, TGraphErrors 
         double totalSyst = FinalTnP * FinalTnP + FinalAco * FinalAco + no_bkvalue * no_bkvalue + mass_rangevalue * mass_rangevalue + FinalHF * FinalHF;
         totalSyst = sqrt(totalSyst);
 
-        h_nominalStat->SetBinContent(i, nominalerror / 1.515);
+        h_nominalStat->SetBinContent(i, nominalerror / sqrt(2.30));
         h_totalSyst->SetBinContent(i, totalSyst);
         cout << "total syst is " << totalSyst << endl;
         h_tnpUSyst->SetBinContent(i, tnpUvalue);
@@ -892,7 +892,7 @@ void plotSystematicUncertainty(TCanvas *c1, TGraphErrors *nominal, TGraphErrors 
         // --- Table 3 dump (values in MeV; 1=0-100%, 2=0-10%, 3=10-20%, 4=20-30%, 5=30-100%)
         const char *obs = isdM ? "dM" : "dWidth";
         cout << "[syst " << obs << "] bin " << i << " : "
-             << "stat="        << 1e3 * nominalerror / 1.515 << "  "
+             << "stat="        << 1e3 * nominalerror / sqrt(2.30) << "  "
              << "MassRange="   << 1e3 * mass_rangevalue      << "  "
              << "BkgTemplate=" << 1e3 * no_bkvalue           << "  "
              << "Acoplanarity="<< 1e3 * FinalAco             << "  "
